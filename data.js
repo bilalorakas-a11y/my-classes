@@ -1,5 +1,5 @@
 const DATA={
-"updated": "27 Dec 2026, 09:24",
+"updated": "27 Dec 2026, 09:35",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -402,8 +402,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "Review 2 · SB 45-46, AB 103",
 "title": "Review of Units 3 and 4",
-"words": "",
-"mats": []
+"words": "equipment, safety, adventurous, play catch, go skating, chat online, rock climbing, rafting, explore a cave",
+"mats": [
+"PRI6_r2"
+]
 },
 {
 "date": "2027-01-13",
@@ -424,8 +426,10 @@ const DATA={
 "cls": "PRI5-0033",
 "lesson": "Unit 4 · Lesson 3 · Reading · SB 39-40, AB 95",
 "title": "Reading: a school story",
-"words": "",
-"mats": []
+"words": "hold up, clever, whisper, parrot, once a week, twice a week, three times a month",
+"mats": [
+"PRI5_u4l3"
+]
 },
 {
 "date": "2027-01-14",
@@ -446,8 +450,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "Cambridge Test Preparation",
 "title": "Listening and speaking",
-"words": "",
-"mats": []
+"words": "introduce, describe, compare, opinion, reason, example, suggest, agree",
+"mats": [
+"PRI6_prep"
+]
 },
 {
 "date": "2027-01-15",
@@ -468,8 +474,10 @@ const DATA={
 "cls": "PRI5-0034",
 "lesson": "P5A Listening, Reading & Writing Test",
 "title": "Test day",
-"words": "",
-"mats": []
+"words": "cereal, fried rice, sour, spicy, walk quickly, speak quietly, play board games, once a week",
+"mats": [
+"PRI5_lrw"
+]
 },
 {
 "date": "2027-01-16",
@@ -478,8 +486,10 @@ const DATA={
 "cls": "KDG1-0067",
 "lesson": "Unit 4 · Lesson 6 · Story Time · SB 5-6, AB 55",
 "title": "Story: my family",
-"words": "",
-"mats": []
+"words": "mummy, daddy, brother, sister, grandma, grandpa",
+"mats": [
+"KDG1_u4l6"
+]
 },
 {
 "date": "2027-01-16",
@@ -488,8 +498,10 @@ const DATA={
 "cls": "PRI1-0014",
 "lesson": "Unit 7 · Lesson 5 · Phonics · SB 31, PB 113-115",
 "title": "Phonics: b, f, y, z",
-"words": "",
-"mats": []
+"words": "ball, bird, fish, fast, yo-yo, yellow, zebra, zoo, superhero, dream",
+"mats": [
+"PRI1_u7l5"
+]
 },
 {
 "date": "2027-01-16",
@@ -498,8 +510,10 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Unit 6 · Lesson 7 · Reflection & Unit Test · WB 76",
 "title": "Unit 6 review and test",
-"words": "",
-"mats": []
+"words": "bank, museum, post office, supermarket, cinema, gym, train station, castle, empty, busy",
+"mats": [
+"SECF_u6l7"
+]
 },
 {
 "date": "2027-01-17",
@@ -508,8 +522,10 @@ const DATA={
 "cls": "KDG2A-0059",
 "lesson": "Unit 6 · Lesson 2 · Let's Learn · SB 10, AB 58",
 "title": "Where's Coco? She's in the bedroom.",
-"words": "",
-"mats": []
+"words": "bedroom, bathroom, living room, kitchen",
+"mats": [
+"KDG2_u6l2"
+]
 },
 {
 "date": "2027-01-17",
@@ -518,8 +534,10 @@ const DATA={
 "cls": "PRI3-0024",
 "lesson": "P3AB Speaking Test",
 "title": "Speaking test day",
-"words": "",
-"mats": []
+"words": "listen, speak, smile, question, answer, picture, market, job",
+"mats": [
+"PRI3_speak"
+]
 },
 {
 "date": "2027-01-17",
@@ -540,8 +558,10 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Project 3A",
 "title": "Eco Day sticker",
-"words": "",
-"mats": []
+"words": "sticker, slogan, logo, save, recycle, reuse, plant, turn off",
+"mats": [
+"SECF_p3"
+]
 },
 {
 "date": "2027-01-19",
@@ -562,8 +582,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "P6A Speaking Test",
 "title": "Speaking test day",
-"words": "",
-"mats": []
+"words": "introduce, describe, compare, opinion, reason, example, suggest, agree",
+"mats": [
+"PRI6_prep"
+]
 },
 {
 "date": "2027-01-20",
@@ -572,8 +594,10 @@ const DATA={
 "cls": "PRI2-0022",
 "lesson": "Cambridge Test Preparation",
 "title": "Listening and speaking",
-"words": "",
-"mats": []
+"words": "doctor, police officer, firefighter, bus driver, book, ball, cat, table",
+"mats": [
+"PRI2_prep"
+]
 },
 {
 "date": "2027-01-20",
@@ -582,8 +606,10 @@ const DATA={
 "cls": "PRI5-0033",
 "lesson": "Unit 4 · Lesson 5 · Reading & Writing · SB 43",
 "title": "Free time survey",
-"words": "",
-"mats": []
+"words": "leisure, school-aged, survey, half, quarter, quite",
+"mats": [
+"PRI5_u4l5"
+]
 },
 {
 "date": "2027-01-21",
@@ -592,8 +618,10 @@ const DATA={
 "cls": "KDG2-0044",
 "lesson": "Unit 5 · Lesson 8 · Let's Count · SB 7, AB 56",
 "title": "Count from 1 to 15",
-"words": "",
-"mats": []
+"words": "rabbit, mouse, ant, spider, bee, flower, tree, sky, butterfly, caterpillar",
+"mats": [
+"KDG2_u5l8"
+]
 },
 {
 "date": "2027-01-21",
@@ -602,8 +630,11 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "P6A Listening, Reading & Writing Test",
 "title": "Test day",
-"words": "",
-"mats": []
+"words": "equipment, safety, adventurous, play catch, go skating, chat online, rock climbing, rafting, explore a cave",
+"mats": [
+"PRI6_r2",
+"PRI6_prep"
+]
 },
 {
 "date": "2027-01-22",
@@ -612,8 +643,10 @@ const DATA={
 "cls": "PRI1-0010",
 "lesson": "Unit 2 · Lesson 5 · Phonics · SB 21, PB 109-111",
 "title": "Phonics: i, n, s, h",
-"words": "",
-"mats": []
+"words": "insect, igloo, nose, nut, sun, snake, hat, horse",
+"mats": [
+"PRI1_u2l5"
+]
 },
 {
 "date": "2027-01-22",
@@ -622,8 +655,10 @@ const DATA={
 "cls": "PRI5-0034",
 "lesson": "Reader 2",
 "title": "Echo and Narcissus",
-"words": "",
-"mats": []
+"words": "echo, handsome, forest, repeat, pool, reflection, lonely, flower",
+"mats": [
+"PRI5_echo"
+]
 },
 {
 "date": "2027-01-23",
@@ -632,8 +667,10 @@ const DATA={
 "cls": "KDG1-0067",
 "lesson": "Unit 4 · Lesson 8 · Review & Test · SB 8",
 "title": "Unit 4 review",
-"words": "",
-"mats": []
+"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, orange, pen",
+"mats": [
+"KDG1_u4l8"
+]
 },
 {
 "date": "2027-01-23",
@@ -642,8 +679,10 @@ const DATA={
 "cls": "PRI1-0014",
 "lesson": "Unit 7 · Lesson 7 · Project Gallery (Unit Test) & Video",
 "title": "Unit 7 test day",
-"words": "",
-"mats": []
+"words": "mum, dad, grandma, grandpa, swim, drive, cook, read, wink, ride a bike",
+"mats": [
+"PRI1_u7l7"
+]
 },
 {
 "date": "2027-01-23",
@@ -652,8 +691,10 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Project 3B",
 "title": "Eco Day sticker: present it",
-"words": "",
-"mats": []
+"words": "sticker, slogan, logo, save, recycle, reuse, plant, turn off",
+"mats": [
+"SECF_p3"
+]
 },
 {
 "date": "2027-01-24",
@@ -662,8 +703,10 @@ const DATA={
 "cls": "KDG2A-0059",
 "lesson": "Unit 6 · Lesson 4 · Let's Read · SB 11, AB 59",
 "title": "Letters qu, v, w · yes, no",
-"words": "",
-"mats": []
+"words": "queen, quiet, van, violin, water, window, yes, no",
+"mats": [
+"KDG2_u6l4"
+]
 },
 {
 "date": "2027-01-24",
@@ -672,8 +715,10 @@ const DATA={
 "cls": "PRI3-0024",
 "lesson": "Reader 1",
 "title": "Jack and the Beanstalk",
-"words": "",
-"mats": []
+"words": "cow, beans, beanstalk, castle, giant, gold, hen, axe",
+"mats": [
+"PRI3_jack"
+]
 },
 {
 "date": "2027-01-24",
@@ -682,8 +727,10 @@ const DATA={
 "cls": "KDG2-0006",
 "lesson": "Unit 5 · Lesson 8 · Let's Count · SB 7, AB 56",
 "title": "Count from 1 to 15",
-"words": "",
-"mats": []
+"words": "rabbit, mouse, ant, spider, bee, flower, tree, sky, butterfly, caterpillar",
+"mats": [
+"KDG2_u5l8"
+]
 },
 {
 "date": "2027-01-24",
@@ -692,8 +739,10 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Unit 7 · Lesson 1 · Vocabulary · SB 112-116, WB 80-81",
 "title": "Health",
-"words": "",
-"mats": []
+"words": "ambulance, blood, chemist's, doctor, nurse, exercise, fall over, temperature, x-ray, accident, appointment, cut, ill, well, cold, earache, headache, stomach ache",
+"mats": [
+"SECF_u7l1"
+]
 },
 {
 "date": "2027-01-26",
@@ -714,8 +763,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "Reader 1",
 "title": "Arachne and Athena",
-"words": "",
-"mats": []
+"words": "weave, goddess, proud, contest, thread, spider, web, angry, sorry",
+"mats": [
+"PRI6_arachne"
+]
 },
 {
 "date": "2027-01-27",
@@ -726,6 +777,7 @@ const DATA={
 "title": "Test day",
 "words": "doctor, chef, teacher, nurse, bus driver, student, farmer, firefighter, police officer, vet",
 "mats": [
+"PRI2_prep",
 "PRI2_u4l7"
 ]
 },
@@ -736,8 +788,10 @@ const DATA={
 "cls": "PRI5-0033",
 "lesson": "Unit 4 · Lesson 7 · Project Gallery (Unit Test) & Video",
 "title": "Unit 4 test day",
-"words": "",
-"mats": []
+"words": "wake up early, speak quietly, speak loudly, walk slowly, walk quickly, read the newspaper, play board games, draw pictures, go for a walk",
+"mats": [
+"PRI5_u4l7"
+]
 },
 {
 "date": "2027-01-28",
@@ -746,8 +800,10 @@ const DATA={
 "cls": "KDG2-0044",
 "lesson": "Unit 6 · Lesson 1 · Vocabulary · SB 9, AB 57",
 "title": "My house: new words",
-"words": "",
-"mats": []
+"words": "bedroom, bathroom, living room, kitchen, bed, bath, sofa, fridge",
+"mats": [
+"KDG2_u6l1"
+]
 },
 {
 "date": "2027-01-28",
@@ -756,8 +812,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "Reader 2",
 "title": "Arachne and Athena",
-"words": "",
-"mats": []
+"words": "weave, goddess, proud, contest, thread, spider, web, angry, sorry",
+"mats": [
+"PRI6_arachne"
+]
 },
 {
 "date": "2027-01-29",
@@ -766,8 +824,10 @@ const DATA={
 "cls": "PRI1-0010",
 "lesson": "Unit 2 · Lesson 7 · Project Gallery (Unit Test) & Video",
 "title": "Unit 2 test day",
-"words": "",
-"mats": []
+"words": "pencil, crayon, rubber, ruler, pencil case, notebook, chair, computer, backpack, map",
+"mats": [
+"PRI1_u2l7"
+]
 },
 {
 "date": "2027-01-29",
@@ -776,8 +836,10 @@ const DATA={
 "cls": "PRI5-0034",
 "lesson": "Unit 5 · Lesson 2 · SB 3-4, AB 61",
 "title": "International foods",
-"words": "",
-"mats": []
+"words": "kebabs, curry, dim sum, bulgogi, rice noodles, fish and chips, pasta, tacos",
+"mats": [
+"PRI5_u5l2"
+]
 },
 {
 "date": "2027-01-30",
@@ -786,8 +848,10 @@ const DATA={
 "cls": "KDG1-0067",
 "lesson": "Real World 2 · SB 10, AB 58",
 "title": "Hello, this is my family",
-"words": "",
-"mats": []
+"words": "family, mummy, daddy, ball, doll, teddy, red, blue, yellow, green",
+"mats": [
+"KDG1_rw2"
+]
 },
 {
 "date": "2027-01-30",
@@ -796,8 +860,10 @@ const DATA={
 "cls": "PRI1-0014",
 "lesson": "Unit 8 · Lesson 2 · SB 35-36, AB 89",
 "title": "My face",
-"words": "",
-"mats": []
+"words": "head, ears, mouth, eyes, nose, neck, big, small",
+"mats": [
+"PRI1_u8l2"
+]
 },
 {
 "date": "2027-01-30",
@@ -806,18 +872,23 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Unit 7 · Lesson 2 · Speaking & Grammar 1 · SB 117-119, WB 82-83",
 "title": "should and shouldn't",
-"words": "",
-"mats": []
+"words": "brush, dentist, floss, teeth, toothache",
+"mats": [
+"SECF_u7l2"
+]
 },
 {
 "date": "2027-01-31",
 "start": "08:15",
 "end": "09:45",
 "cls": "KDG2A-0059",
-"lesson": "Unit 6 · next lesson (check the school's schedule)",
-"title": "My house",
-"words": "",
-"mats": []
+"lesson": "Unit 6 · Lesson 6 · Story Time 1 · SB 13, NB 95-96",
+"title": "Story: in the house",
+"words": "bedroom, bathroom, living room, kitchen",
+"mats": [
+"KDG2_u6l2",
+"KDG2_u6l1"
+]
 },
 {
 "date": "2027-01-31",
@@ -826,8 +897,10 @@ const DATA={
 "cls": "PRI3-0024",
 "lesson": "Unit 5 · Lesson 1 · SB 1-2, AB 55",
 "title": "Appearance",
-"words": "",
-"mats": []
+"words": "tall, short, pretty, handsome, old, young",
+"mats": [
+"PRI3_u5l1"
+]
 },
 {
 "date": "2027-01-31",
@@ -836,8 +909,10 @@ const DATA={
 "cls": "KDG2-0006",
 "lesson": "Unit 6 · Lesson 1 · Vocabulary · SB 9, AB 57",
 "title": "My house: new words",
-"words": "",
-"mats": []
+"words": "bedroom, bathroom, living room, kitchen, bed, bath, sofa, fridge",
+"mats": [
+"KDG2_u6l1"
+]
 },
 {
 "date": "2027-01-31",
@@ -846,11 +921,403 @@ const DATA={
 "cls": "SECF-0053",
 "lesson": "Unit 7 · Lesson 3 · Reading · SB 120-121, WB 84-85",
 "title": "Health reading",
-"words": "",
-"mats": []
+"words": "grateful, mind, relax, suggest, tired",
+"mats": [
+"SECF_u7l3"
+]
 }
 ],
 "materials": [
+{
+"id": "PRI3_u5l1",
+"cls": "PRI3",
+"title": "Appearance: Is He Tall? 🧍",
+"date": "2027-01-31",
+"words": "tall, short, pretty, handsome, old, young",
+"f": {
+"game": "lessons/PRI3_u5l1/game.html",
+"slides": "lessons/PRI3_u5l1/slides.html",
+"answers": "lessons/PRI3_u5l1/answers.html",
+"ws": "lessons/PRI3_u5l1/worksheet.pdf",
+"docx": "lessons/PRI3_u5l1/worksheet.docx"
+},
+"th": "thumbs/PRI3_u5l1.jpg"
+},
+{
+"id": "SECF_u7l3",
+"cls": "SECF",
+"title": "A Healthy Mind 🧠",
+"date": "2027-01-31",
+"words": "grateful, mind, relax, suggest, tired",
+"f": {
+"game": "lessons/SECF_u7l3/game.html",
+"slides": "lessons/SECF_u7l3/slides.html",
+"answers": "lessons/SECF_u7l3/answers.html",
+"ws": "lessons/SECF_u7l3/worksheet.pdf",
+"docx": "lessons/SECF_u7l3/worksheet.docx"
+},
+"th": "thumbs/SECF_u7l3.jpg"
+},
+{
+"id": "KDG1_rw2",
+"cls": "KDG1",
+"title": "Hello! This Is My Family 👋",
+"date": "2027-01-30",
+"words": "family, mummy, daddy, ball, doll, teddy, red, blue, yellow, green",
+"f": {
+"game": "lessons/KDG1_rw2/game.html",
+"slides": "lessons/KDG1_rw2/slides.html",
+"answers": "lessons/KDG1_rw2/answers.html",
+"ws": "lessons/KDG1_rw2/worksheet.pdf",
+"docx": "lessons/KDG1_rw2/worksheet.docx"
+},
+"th": "thumbs/KDG1_rw2.jpg"
+},
+{
+"id": "PRI1_u8l2",
+"cls": "PRI1",
+"title": "My Face 😀",
+"date": "2027-01-30",
+"words": "head, ears, mouth, eyes, nose, neck, big, small",
+"f": {
+"game": "lessons/PRI1_u8l2/game.html",
+"slides": "lessons/PRI1_u8l2/slides.html",
+"answers": "lessons/PRI1_u8l2/answers.html",
+"ws": "lessons/PRI1_u8l2/worksheet.pdf",
+"docx": "lessons/PRI1_u8l2/worksheet.docx"
+},
+"th": "thumbs/PRI1_u8l2.jpg"
+},
+{
+"id": "SECF_u7l2",
+"cls": "SECF",
+"title": "You Should Brush Your Teeth! 🪥",
+"date": "2027-01-30",
+"words": "brush, dentist, floss, teeth, toothache",
+"f": {
+"game": "lessons/SECF_u7l2/game.html",
+"slides": "lessons/SECF_u7l2/slides.html",
+"answers": "lessons/SECF_u7l2/answers.html",
+"ws": "lessons/SECF_u7l2/worksheet.pdf",
+"docx": "lessons/SECF_u7l2/worksheet.docx"
+},
+"th": "thumbs/SECF_u7l2.jpg"
+},
+{
+"id": "PRI1_u2l7",
+"cls": "PRI1",
+"title": "Unit 2 Test Day: My Classroom 🏫",
+"date": "2027-01-29",
+"words": "pencil, crayon, rubber, ruler, pencil case, notebook, chair, computer, backpack, map",
+"f": {
+"game": "lessons/PRI1_u2l7/game.html",
+"slides": "lessons/PRI1_u2l7/slides.html",
+"answers": "lessons/PRI1_u2l7/answers.html",
+"ws": "lessons/PRI1_u2l7/worksheet.pdf",
+"docx": "lessons/PRI1_u2l7/worksheet.docx"
+},
+"th": "thumbs/PRI1_u2l7.jpg"
+},
+{
+"id": "PRI5_u5l2",
+"cls": "PRI5",
+"title": "International Foods 🌮",
+"date": "2027-01-29",
+"words": "kebabs, curry, dim sum, bulgogi, rice noodles, fish and chips, pasta, tacos",
+"f": {
+"game": "lessons/PRI5_u5l2/game.html",
+"slides": "lessons/PRI5_u5l2/slides.html",
+"answers": "lessons/PRI5_u5l2/answers.html",
+"ws": "lessons/PRI5_u5l2/worksheet.pdf",
+"docx": "lessons/PRI5_u5l2/worksheet.docx"
+},
+"th": "thumbs/PRI5_u5l2.jpg"
+},
+{
+"id": "KDG2_u6l1",
+"cls": "KDG2",
+"title": "My House 🏠",
+"date": "2027-01-28",
+"words": "bedroom, bathroom, living room, kitchen, bed, bath, sofa, fridge",
+"f": {
+"game": "lessons/KDG2_u6l1/game.html",
+"slides": "lessons/KDG2_u6l1/slides.html",
+"answers": "lessons/KDG2_u6l1/answers.html",
+"ws": "lessons/KDG2_u6l1/worksheet.pdf",
+"docx": "lessons/KDG2_u6l1/worksheet.docx"
+},
+"th": "thumbs/KDG2_u6l1.jpg"
+},
+{
+"id": "PRI5_u4l7",
+"cls": "PRI5",
+"title": "Unit 4 Test Day: Habits and Free Time ⏰",
+"date": "2027-01-27",
+"words": "wake up early, speak quietly, speak loudly, walk slowly, walk quickly, read the newspaper, play board games, draw pictures, go for a walk",
+"f": {
+"game": "lessons/PRI5_u4l7/game.html",
+"slides": "lessons/PRI5_u4l7/slides.html",
+"answers": "lessons/PRI5_u4l7/answers.html",
+"ws": "lessons/PRI5_u4l7/worksheet.pdf",
+"docx": "lessons/PRI5_u4l7/worksheet.docx"
+},
+"th": "thumbs/PRI5_u4l7.jpg"
+},
+{
+"id": "PRI6_arachne",
+"cls": "PRI6",
+"title": "Arachne and Athena 🕸️",
+"date": "2027-01-26",
+"words": "weave, goddess, proud, contest, thread, spider, web, angry, sorry",
+"f": {
+"game": "lessons/PRI6_arachne/game.html",
+"slides": "lessons/PRI6_arachne/slides.html",
+"answers": "lessons/PRI6_arachne/answers.html",
+"ws": "lessons/PRI6_arachne/worksheet.pdf",
+"docx": "lessons/PRI6_arachne/worksheet.docx"
+},
+"th": "thumbs/PRI6_arachne.jpg"
+},
+{
+"id": "KDG2_u6l4",
+"cls": "KDG2",
+"title": "Sounds: qu, v, w 🌊",
+"date": "2027-01-24",
+"words": "queen, quiet, van, violin, water, window, yes, no",
+"f": {
+"game": "lessons/KDG2_u6l4/game.html",
+"slides": "lessons/KDG2_u6l4/slides.html",
+"answers": "lessons/KDG2_u6l4/answers.html",
+"ws": "lessons/KDG2_u6l4/worksheet.pdf",
+"docx": "lessons/KDG2_u6l4/worksheet.docx"
+},
+"th": "thumbs/KDG2_u6l4.jpg"
+},
+{
+"id": "PRI3_jack",
+"cls": "PRI3",
+"title": "Jack and the Beanstalk 🌱",
+"date": "2027-01-24",
+"words": "cow, beans, beanstalk, castle, giant, gold, hen, axe",
+"f": {
+"game": "lessons/PRI3_jack/game.html",
+"slides": "lessons/PRI3_jack/slides.html",
+"answers": "lessons/PRI3_jack/answers.html",
+"ws": "lessons/PRI3_jack/worksheet.pdf",
+"docx": "lessons/PRI3_jack/worksheet.docx"
+},
+"th": "thumbs/PRI3_jack.jpg"
+},
+{
+"id": "SECF_u7l1",
+"cls": "SECF",
+"title": "Health: What's the Matter? 🩺",
+"date": "2027-01-24",
+"words": "ambulance, blood, chemist's, doctor, nurse, exercise, fall over, temperature, x-ray, accident, appointment, cut, ill, well, cold, earache, headache, stomach ache",
+"f": {
+"game": "lessons/SECF_u7l1/game.html",
+"slides": "lessons/SECF_u7l1/slides.html",
+"answers": "lessons/SECF_u7l1/answers.html",
+"ws": "lessons/SECF_u7l1/worksheet.pdf",
+"docx": "lessons/SECF_u7l1/worksheet.docx"
+},
+"th": "thumbs/SECF_u7l1.jpg"
+},
+{
+"id": "KDG1_u4l8",
+"cls": "KDG1",
+"title": "Unit 4 Review: My Family ⭐",
+"date": "2027-01-23",
+"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, orange, pen",
+"f": {
+"game": "lessons/KDG1_u4l8/game.html",
+"slides": "lessons/KDG1_u4l8/slides.html",
+"answers": "lessons/KDG1_u4l8/answers.html",
+"ws": "lessons/KDG1_u4l8/worksheet.pdf",
+"docx": "lessons/KDG1_u4l8/worksheet.docx"
+},
+"th": "thumbs/KDG1_u4l8.jpg"
+},
+{
+"id": "PRI1_u7l7",
+"cls": "PRI1",
+"title": "Unit 7 Test Day: What Can You Do? 🌟",
+"date": "2027-01-23",
+"words": "mum, dad, grandma, grandpa, swim, drive, cook, read, wink, ride a bike",
+"f": {
+"game": "lessons/PRI1_u7l7/game.html",
+"slides": "lessons/PRI1_u7l7/slides.html",
+"answers": "lessons/PRI1_u7l7/answers.html",
+"ws": "lessons/PRI1_u7l7/worksheet.pdf",
+"docx": "lessons/PRI1_u7l7/worksheet.docx"
+},
+"th": "thumbs/PRI1_u7l7.jpg"
+},
+{
+"id": "PRI1_u2l5",
+"cls": "PRI1",
+"title": "Phonics: i, n, s, h 🐍",
+"date": "2027-01-22",
+"words": "insect, igloo, nose, nut, sun, snake, hat, horse",
+"f": {
+"game": "lessons/PRI1_u2l5/game.html",
+"slides": "lessons/PRI1_u2l5/slides.html",
+"answers": "lessons/PRI1_u2l5/answers.html",
+"ws": "lessons/PRI1_u2l5/worksheet.pdf",
+"docx": "lessons/PRI1_u2l5/worksheet.docx"
+},
+"th": "thumbs/PRI1_u2l5.jpg"
+},
+{
+"id": "PRI5_echo",
+"cls": "PRI5",
+"title": "Echo and Narcissus 🌼",
+"date": "2027-01-22",
+"words": "echo, handsome, forest, repeat, pool, reflection, lonely, flower",
+"f": {
+"game": "lessons/PRI5_echo/game.html",
+"slides": "lessons/PRI5_echo/slides.html",
+"answers": "lessons/PRI5_echo/answers.html",
+"ws": "lessons/PRI5_echo/worksheet.pdf",
+"docx": "lessons/PRI5_echo/worksheet.docx"
+},
+"th": "thumbs/PRI5_echo.jpg"
+},
+{
+"id": "KDG2_u5l8",
+"cls": "KDG2",
+"title": "Count from 1 to 15! 🔢",
+"date": "2027-01-21",
+"words": "rabbit, mouse, ant, spider, bee, flower, tree, sky, butterfly, caterpillar",
+"f": {
+"game": "lessons/KDG2_u5l8/game.html",
+"slides": "lessons/KDG2_u5l8/slides.html",
+"answers": "lessons/KDG2_u5l8/answers.html",
+"ws": "lessons/KDG2_u5l8/worksheet.pdf",
+"docx": "lessons/KDG2_u5l8/worksheet.docx"
+},
+"th": "thumbs/KDG2_u5l8.jpg"
+},
+{
+"id": "PRI2_prep",
+"cls": "PRI2",
+"title": "Exam Heroes: Listen and Speak 🎧",
+"date": "2027-01-20",
+"words": "doctor, police officer, firefighter, bus driver, book, ball, cat, table",
+"f": {
+"game": "lessons/PRI2_prep/game.html",
+"slides": "lessons/PRI2_prep/slides.html",
+"answers": "lessons/PRI2_prep/answers.html",
+"ws": "lessons/PRI2_prep/worksheet.pdf",
+"docx": "lessons/PRI2_prep/worksheet.docx"
+},
+"th": "thumbs/PRI2_prep.jpg"
+},
+{
+"id": "PRI5_u4l5",
+"cls": "PRI5",
+"title": "A Survey about Free Time 📊",
+"date": "2027-01-20",
+"words": "leisure, school-aged, survey, half, quarter, quite",
+"f": {
+"game": "lessons/PRI5_u4l5/game.html",
+"slides": "lessons/PRI5_u4l5/slides.html",
+"answers": "lessons/PRI5_u4l5/answers.html",
+"ws": "lessons/PRI5_u4l5/worksheet.pdf",
+"docx": "lessons/PRI5_u4l5/worksheet.docx"
+},
+"th": "thumbs/PRI5_u4l5.jpg"
+},
+{
+"id": "KDG2_u6l2",
+"cls": "KDG2",
+"title": "Where's Coco? 🔍",
+"date": "2027-01-17",
+"words": "bedroom, bathroom, living room, kitchen",
+"f": {
+"game": "lessons/KDG2_u6l2/game.html",
+"slides": "lessons/KDG2_u6l2/slides.html",
+"answers": "lessons/KDG2_u6l2/answers.html",
+"ws": "lessons/KDG2_u6l2/worksheet.pdf",
+"docx": "lessons/KDG2_u6l2/worksheet.docx"
+},
+"th": "thumbs/KDG2_u6l2.jpg"
+},
+{
+"id": "PRI3_speak",
+"cls": "PRI3",
+"title": "Speaking Test Heroes 🎤",
+"date": "2027-01-17",
+"words": "listen, speak, smile, question, answer, picture, market, job",
+"f": {
+"game": "lessons/PRI3_speak/game.html",
+"slides": "lessons/PRI3_speak/slides.html",
+"answers": "lessons/PRI3_speak/answers.html",
+"ws": "lessons/PRI3_speak/worksheet.pdf",
+"docx": "lessons/PRI3_speak/worksheet.docx"
+},
+"th": "thumbs/PRI3_speak.jpg"
+},
+{
+"id": "SECF_p3",
+"cls": "SECF",
+"title": "Eco Day Sticker 🌍",
+"date": "2027-01-17",
+"words": "sticker, slogan, logo, save, recycle, reuse, plant, turn off",
+"f": {
+"game": "lessons/SECF_p3/game.html",
+"slides": "lessons/SECF_p3/slides.html",
+"answers": "lessons/SECF_p3/answers.html",
+"ws": "lessons/SECF_p3/worksheet.pdf",
+"docx": "lessons/SECF_p3/worksheet.docx"
+},
+"th": "thumbs/SECF_p3.jpg"
+},
+{
+"id": "KDG1_u4l6",
+"cls": "KDG1",
+"title": "Story Time: My Family! 👨‍👩‍👧‍👦",
+"date": "2027-01-16",
+"words": "mummy, daddy, brother, sister, grandma, grandpa",
+"f": {
+"game": "lessons/KDG1_u4l6/game.html",
+"slides": "lessons/KDG1_u4l6/slides.html",
+"answers": "lessons/KDG1_u4l6/answers.html",
+"ws": "lessons/KDG1_u4l6/worksheet.pdf",
+"docx": "lessons/KDG1_u4l6/worksheet.docx"
+},
+"th": "thumbs/KDG1_u4l6.jpg"
+},
+{
+"id": "PRI1_u7l5",
+"cls": "PRI1",
+"title": "Phonics: b, f, y, z 🦸",
+"date": "2027-01-16",
+"words": "ball, bird, fish, fast, yo-yo, yellow, zebra, zoo, superhero, dream",
+"f": {
+"game": "lessons/PRI1_u7l5/game.html",
+"slides": "lessons/PRI1_u7l5/slides.html",
+"answers": "lessons/PRI1_u7l5/answers.html",
+"ws": "lessons/PRI1_u7l5/worksheet.pdf",
+"docx": "lessons/PRI1_u7l5/worksheet.docx"
+},
+"th": "thumbs/PRI1_u7l5.jpg"
+},
+{
+"id": "SECF_u6l7",
+"cls": "SECF",
+"title": "Unit 6 Review: City Challenge 🌆",
+"date": "2027-01-16",
+"words": "bank, museum, post office, supermarket, cinema, gym, train station, castle, empty, busy",
+"f": {
+"game": "lessons/SECF_u6l7/game.html",
+"slides": "lessons/SECF_u6l7/slides.html",
+"answers": "lessons/SECF_u6l7/answers.html",
+"ws": "lessons/SECF_u6l7/worksheet.pdf",
+"docx": "lessons/SECF_u6l7/worksheet.docx"
+},
+"th": "thumbs/SECF_u6l7.jpg"
+},
 {
 "id": "PRI1_u2l3",
 "cls": "PRI1",
@@ -867,6 +1334,36 @@ const DATA={
 "th": "thumbs/PRI1_u2l3.jpg"
 },
 {
+"id": "PRI5_lrw",
+"cls": "PRI5",
+"title": "Test Day Warm-up: Units 3 and 4 💪",
+"date": "2027-01-15",
+"words": "cereal, fried rice, sour, spicy, walk quickly, speak quietly, play board games, once a week",
+"f": {
+"game": "lessons/PRI5_lrw/game.html",
+"slides": "lessons/PRI5_lrw/slides.html",
+"answers": "lessons/PRI5_lrw/answers.html",
+"ws": "lessons/PRI5_lrw/worksheet.pdf",
+"docx": "lessons/PRI5_lrw/worksheet.docx"
+},
+"th": "thumbs/PRI5_lrw.jpg"
+},
+{
+"id": "PRI6_prep",
+"cls": "PRI6",
+"title": "Exam Heroes: Say More! 🎤",
+"date": "2027-01-14",
+"words": "introduce, describe, compare, opinion, reason, example, suggest, agree",
+"f": {
+"game": "lessons/PRI6_prep/game.html",
+"slides": "lessons/PRI6_prep/slides.html",
+"answers": "lessons/PRI6_prep/answers.html",
+"ws": "lessons/PRI6_prep/worksheet.pdf",
+"docx": "lessons/PRI6_prep/worksheet.docx"
+},
+"th": "thumbs/PRI6_prep.jpg"
+},
+{
 "id": "PRI2_u4l7",
 "cls": "PRI2",
 "title": "Unit 4 Test Day: am, is, are 🏙️",
@@ -880,6 +1377,36 @@ const DATA={
 "docx": "lessons/PRI2_u4l7/worksheet.docx"
 },
 "th": "thumbs/PRI2_u4l7.jpg"
+},
+{
+"id": "PRI5_u4l3",
+"cls": "PRI5",
+"title": "Story Day: Show and Tell 🦜",
+"date": "2027-01-13",
+"words": "hold up, clever, whisper, parrot, once a week, twice a week, three times a month",
+"f": {
+"game": "lessons/PRI5_u4l3/game.html",
+"slides": "lessons/PRI5_u4l3/slides.html",
+"answers": "lessons/PRI5_u4l3/answers.html",
+"ws": "lessons/PRI5_u4l3/worksheet.pdf",
+"docx": "lessons/PRI5_u4l3/worksheet.docx"
+},
+"th": "thumbs/PRI5_u4l3.jpg"
+},
+{
+"id": "PRI6_r2",
+"cls": "PRI6",
+"title": "Review 2: Stay Safe, Be Adventurous! ⛑️",
+"date": "2027-01-12",
+"words": "equipment, safety, adventurous, play catch, go skating, chat online, rock climbing, rafting, explore a cave",
+"f": {
+"game": "lessons/PRI6_r2/game.html",
+"slides": "lessons/PRI6_r2/slides.html",
+"answers": "lessons/PRI6_r2/answers.html",
+"ws": "lessons/PRI6_r2/worksheet.pdf",
+"docx": "lessons/PRI6_r2/worksheet.docx"
+},
+"th": "thumbs/PRI6_r2.jpg"
 },
 {
 "id": "KDG2_u5l4",
