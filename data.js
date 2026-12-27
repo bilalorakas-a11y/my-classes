@@ -1,5 +1,5 @@
 const DATA={
-"updated": "27 Dec 2026, 09:40",
+"updated": "27 Dec 2026, 09:53",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -182,7 +182,7 @@ const DATA={
 "cls": "PRI3-0024",
 "lesson": "Unit 4 · Lesson 6 · Grammar & Phonics · SB 44, PB 126-128",
 "title": "Phonics: ear, air",
-"words": "Homework: AB 98",
+"words": "hear, ear, beard, spear, clear, appears, chair, hair, pair, fair, stairs, Claire",
 "mats": [
 "PRI3_u4l6"
 ]
@@ -4013,9 +4013,9 @@ const DATA={
 {
 "id": "PRI3_u4l6",
 "cls": "PRI3",
-"title": "At the Fair: ear and air 🎡",
+"title": "Claire at the Fair: ear and air 🎡",
 "date": "2027-01-03",
-"words": "air, hair, chair, fair, stairs, ear, year, hear, near, tear",
+"words": "hear, ear, beard, spear, clear, appears, chair, hair, pair, fair, stairs, Claire",
 "f": {
 "game": "lessons/PRI3_u4l6/game.html",
 "slides": "lessons/PRI3_u4l6/slides.html",
