@@ -1,5 +1,5 @@
 const DATA={
-"updated": "27 Dec 2026, 09:57",
+"updated": "27 Dec 2026, 10:10",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -10957,6 +10957,11 @@ const DATA={
 "ws": "lessons/PRI3_u5l1/worksheet.pdf",
 "docx": "lessons/PRI3_u5l1/worksheet.docx"
 },
+"em": [
+"🦒",
+"🐧",
+"👸"
+],
 "th": "thumbs/PRI3_u5l1.jpg"
 },
 {
@@ -10972,6 +10977,11 @@ const DATA={
 "ws": "lessons/SECF_u7l3/worksheet.pdf",
 "docx": "lessons/SECF_u7l3/worksheet.docx"
 },
+"em": [
+"🙏",
+"🧠",
+"😌"
+],
 "th": "thumbs/SECF_u7l3.jpg"
 },
 {
@@ -10987,6 +10997,11 @@ const DATA={
 "ws": "lessons/KDG1_rw2/worksheet.pdf",
 "docx": "lessons/KDG1_rw2/worksheet.docx"
 },
+"em": [
+"👩",
+"👨",
+"👧"
+],
 "th": "thumbs/KDG1_rw2.jpg"
 },
 {
@@ -11002,6 +11017,11 @@ const DATA={
 "ws": "lessons/PRI1_u8l2/worksheet.pdf",
 "docx": "lessons/PRI1_u8l2/worksheet.docx"
 },
+"em": [
+"👂",
+"👄",
+"👀"
+],
 "th": "thumbs/PRI1_u8l2.jpg"
 },
 {
@@ -11017,6 +11037,11 @@ const DATA={
 "ws": "lessons/SECF_u7l2/worksheet.pdf",
 "docx": "lessons/SECF_u7l2/worksheet.docx"
 },
+"em": [
+"🪥",
+"👩‍⚕️",
+"🧵"
+],
 "th": "thumbs/SECF_u7l2.jpg"
 },
 {
@@ -11032,6 +11057,11 @@ const DATA={
 "ws": "lessons/PRI1_u2l7/worksheet.pdf",
 "docx": "lessons/PRI1_u2l7/worksheet.docx"
 },
+"em": [
+"✏️",
+"🖍️",
+"🧼"
+],
 "th": "thumbs/PRI1_u2l7.jpg"
 },
 {
@@ -11047,6 +11077,11 @@ const DATA={
 "ws": "lessons/PRI5_u5l2/worksheet.pdf",
 "docx": "lessons/PRI5_u5l2/worksheet.docx"
 },
+"em": [
+"🍢",
+"🍛",
+"🥟"
+],
 "th": "thumbs/PRI5_u5l2.jpg"
 },
 {
@@ -11062,6 +11097,11 @@ const DATA={
 "ws": "lessons/KDG2_u6l1/worksheet.pdf",
 "docx": "lessons/KDG2_u6l1/worksheet.docx"
 },
+"em": [
+"🛏️",
+"🚿",
+"🛋️"
+],
 "th": "thumbs/KDG2_u6l1.jpg"
 },
 {
@@ -11077,6 +11117,11 @@ const DATA={
 "ws": "lessons/PRI5_u4l7/worksheet.pdf",
 "docx": "lessons/PRI5_u4l7/worksheet.docx"
 },
+"em": [
+"🌅",
+"🤫",
+"📢"
+],
 "th": "thumbs/PRI5_u4l7.jpg"
 },
 {
@@ -11092,6 +11137,11 @@ const DATA={
 "ws": "lessons/PRI6_arachne/worksheet.pdf",
 "docx": "lessons/PRI6_arachne/worksheet.docx"
 },
+"em": [
+"🧵",
+"👸",
+"😤"
+],
 "th": "thumbs/PRI6_arachne.jpg"
 },
 {
@@ -11107,6 +11157,11 @@ const DATA={
 "ws": "lessons/KDG2_u6l4/worksheet.pdf",
 "docx": "lessons/KDG2_u6l4/worksheet.docx"
 },
+"em": [
+"👸",
+"🤫",
+"🚐"
+],
 "th": "thumbs/KDG2_u6l4.jpg"
 },
 {
@@ -11122,6 +11177,11 @@ const DATA={
 "ws": "lessons/PRI3_jack/worksheet.pdf",
 "docx": "lessons/PRI3_jack/worksheet.docx"
 },
+"em": [
+"🐄",
+"🫘",
+"🌱"
+],
 "th": "thumbs/PRI3_jack.jpg"
 },
 {
@@ -11137,6 +11197,11 @@ const DATA={
 "ws": "lessons/SECF_u7l1/worksheet.pdf",
 "docx": "lessons/SECF_u7l1/worksheet.docx"
 },
+"em": [
+"🚑",
+"🩸",
+"💊"
+],
 "th": "thumbs/SECF_u7l1.jpg"
 },
 {
@@ -11152,6 +11217,11 @@ const DATA={
 "ws": "lessons/KDG1_u4l8/worksheet.pdf",
 "docx": "lessons/KDG1_u4l8/worksheet.docx"
 },
+"em": [
+"👩",
+"👨",
+"👦"
+],
 "th": "thumbs/KDG1_u4l8.jpg"
 },
 {
@@ -11167,6 +11237,11 @@ const DATA={
 "ws": "lessons/PRI1_u7l7/worksheet.pdf",
 "docx": "lessons/PRI1_u7l7/worksheet.docx"
 },
+"em": [
+"👩",
+"👨",
+"👧"
+],
 "th": "thumbs/PRI1_u7l7.jpg"
 },
 {
@@ -11182,6 +11257,11 @@ const DATA={
 "ws": "lessons/PRI1_u2l5/worksheet.pdf",
 "docx": "lessons/PRI1_u2l5/worksheet.docx"
 },
+"em": [
+"🐞",
+"❄️",
+"👃"
+],
 "th": "thumbs/PRI1_u2l5.jpg"
 },
 {
@@ -11197,6 +11277,11 @@ const DATA={
 "ws": "lessons/PRI5_echo/worksheet.pdf",
 "docx": "lessons/PRI5_echo/worksheet.docx"
 },
+"em": [
+"🤴",
+"🌲",
+"🔁"
+],
 "th": "thumbs/PRI5_echo.jpg"
 },
 {
@@ -11212,6 +11297,11 @@ const DATA={
 "ws": "lessons/KDG2_u5l8/worksheet.pdf",
 "docx": "lessons/KDG2_u5l8/worksheet.docx"
 },
+"em": [
+"🐰",
+"🐭",
+"🐜"
+],
 "th": "thumbs/KDG2_u5l8.jpg"
 },
 {
@@ -11227,6 +11317,11 @@ const DATA={
 "ws": "lessons/PRI2_prep/worksheet.pdf",
 "docx": "lessons/PRI2_prep/worksheet.docx"
 },
+"em": [
+"👩‍⚕️",
+"👮",
+"👨‍🚒"
+],
 "th": "thumbs/PRI2_prep.jpg"
 },
 {
@@ -11242,6 +11337,11 @@ const DATA={
 "ws": "lessons/PRI5_u4l5/worksheet.pdf",
 "docx": "lessons/PRI5_u4l5/worksheet.docx"
 },
+"em": [
+"🏖️",
+"🎒",
+"📋"
+],
 "th": "thumbs/PRI5_u4l5.jpg"
 },
 {
@@ -11257,6 +11357,11 @@ const DATA={
 "ws": "lessons/KDG2_u6l2/worksheet.pdf",
 "docx": "lessons/KDG2_u6l2/worksheet.docx"
 },
+"em": [
+"🛏️",
+"🚿",
+"🛋️"
+],
 "th": "thumbs/KDG2_u6l2.jpg"
 },
 {
@@ -11272,6 +11377,11 @@ const DATA={
 "ws": "lessons/PRI3_speak/worksheet.pdf",
 "docx": "lessons/PRI3_speak/worksheet.docx"
 },
+"em": [
+"👂",
+"😊",
+"❓"
+],
 "th": "thumbs/PRI3_speak.jpg"
 },
 {
@@ -11287,6 +11397,11 @@ const DATA={
 "ws": "lessons/SECF_p3/worksheet.pdf",
 "docx": "lessons/SECF_p3/worksheet.docx"
 },
+"em": [
+"🏷️",
+"💬",
+"🎨"
+],
 "th": "thumbs/SECF_p3.jpg"
 },
 {
@@ -11302,6 +11417,11 @@ const DATA={
 "ws": "lessons/KDG1_u4l6/worksheet.pdf",
 "docx": "lessons/KDG1_u4l6/worksheet.docx"
 },
+"em": [
+"👩",
+"👨",
+"👦"
+],
 "th": "thumbs/KDG1_u4l6.jpg"
 },
 {
@@ -11317,6 +11437,11 @@ const DATA={
 "ws": "lessons/PRI1_u7l5/worksheet.pdf",
 "docx": "lessons/PRI1_u7l5/worksheet.docx"
 },
+"em": [
+"⚽",
+"🐦",
+"🐟"
+],
 "th": "thumbs/PRI1_u7l5.jpg"
 },
 {
@@ -11332,6 +11457,11 @@ const DATA={
 "ws": "lessons/SECF_u6l7/worksheet.pdf",
 "docx": "lessons/SECF_u6l7/worksheet.docx"
 },
+"em": [
+"🏦",
+"🏛️",
+"🏤"
+],
 "th": "thumbs/SECF_u6l7.jpg"
 },
 {
@@ -11347,6 +11477,11 @@ const DATA={
 "ws": "lessons/PRI1_u2l3/worksheet.pdf",
 "docx": "lessons/PRI1_u2l3/worksheet.docx"
 },
+"em": [
+"🐵",
+"🐭",
+"🥛"
+],
 "th": "thumbs/PRI1_u2l3.jpg"
 },
 {
@@ -11362,6 +11497,11 @@ const DATA={
 "ws": "lessons/PRI5_lrw/worksheet.pdf",
 "docx": "lessons/PRI5_lrw/worksheet.docx"
 },
+"em": [
+"🥣",
+"🍚",
+"🍋"
+],
 "th": "thumbs/PRI5_lrw.jpg"
 },
 {
@@ -11377,6 +11517,11 @@ const DATA={
 "ws": "lessons/PRI6_prep/worksheet.pdf",
 "docx": "lessons/PRI6_prep/worksheet.docx"
 },
+"em": [
+"👋",
+"🖼️",
+"⚖️"
+],
 "th": "thumbs/PRI6_prep.jpg"
 },
 {
@@ -11392,6 +11537,11 @@ const DATA={
 "ws": "lessons/PRI2_u4l7/worksheet.pdf",
 "docx": "lessons/PRI2_u4l7/worksheet.docx"
 },
+"em": [
+"👨‍⚕️",
+"👨‍🍳",
+"👩‍🏫"
+],
 "th": "thumbs/PRI2_u4l7.jpg"
 },
 {
@@ -11407,6 +11557,11 @@ const DATA={
 "ws": "lessons/PRI5_u4l3/worksheet.pdf",
 "docx": "lessons/PRI5_u4l3/worksheet.docx"
 },
+"em": [
+"🙌",
+"🧠",
+"🤫"
+],
 "th": "thumbs/PRI5_u4l3.jpg"
 },
 {
@@ -11422,6 +11577,11 @@ const DATA={
 "ws": "lessons/PRI6_r2/worksheet.pdf",
 "docx": "lessons/PRI6_r2/worksheet.docx"
 },
+"em": [
+"⛑️",
+"🦺",
+"🤠"
+],
 "th": "thumbs/PRI6_r2.jpg"
 },
 {
@@ -11437,6 +11597,11 @@ const DATA={
 "ws": "lessons/KDG2_u5l4/worksheet.pdf",
 "docx": "lessons/KDG2_u5l4/worksheet.docx"
 },
+"em": [
+"🦊",
+"🐟",
+"☂️"
+],
 "th": "thumbs/KDG2_u5l4.jpg"
 },
 {
@@ -11452,6 +11617,11 @@ const DATA={
 "ws": "lessons/KDG2_u5l9/worksheet.pdf",
 "docx": "lessons/KDG2_u5l9/worksheet.docx"
 },
+"em": [
+"🐰",
+"🐭",
+"🕷️"
+],
 "th": "thumbs/KDG2_u5l9.jpg"
 },
 {
@@ -11467,6 +11637,11 @@ const DATA={
 "ws": "lessons/PRI3_r2/worksheet.pdf",
 "docx": "lessons/PRI3_r2/worksheet.docx"
 },
+"em": [
+"🍇",
+"🍉",
+"🍄"
+],
 "th": "thumbs/PRI3_r2.jpg"
 },
 {
@@ -11482,6 +11657,11 @@ const DATA={
 "ws": "lessons/SECF_u6l6/worksheet.pdf",
 "docx": "lessons/SECF_u6l6/worksheet.docx"
 },
+"em": [
+"🚌",
+"🧑‍🏫",
+"🧳"
+],
 "th": "thumbs/SECF_u6l6.jpg"
 },
 {
@@ -11497,6 +11677,11 @@ const DATA={
 "ws": "lessons/KDG1_u4l4/worksheet.pdf",
 "docx": "lessons/KDG1_u4l4/worksheet.docx"
 },
+"em": [
+"🐵",
+"🌙",
+"👃"
+],
 "th": "thumbs/KDG1_u4l4.jpg"
 },
 {
@@ -11512,6 +11697,11 @@ const DATA={
 "ws": "lessons/PRI1_u7l3/worksheet.pdf",
 "docx": "lessons/PRI1_u7l3/worksheet.docx"
 },
+"em": [
+"🏊",
+"🚗",
+"🍳"
+],
 "th": "thumbs/PRI1_u7l3.jpg"
 },
 {
@@ -11527,6 +11717,11 @@ const DATA={
 "ws": "lessons/SECF_u6l5/worksheet.pdf",
 "docx": "lessons/SECF_u6l5/worksheet.docx"
 },
+"em": [
+"🏙️",
+"🌳",
+"🏛️"
+],
 "th": "thumbs/SECF_u6l5.jpg"
 },
 {
@@ -11542,6 +11737,11 @@ const DATA={
 "ws": "lessons/PRI1_u2l1/worksheet.pdf",
 "docx": "lessons/PRI1_u2l1/worksheet.docx"
 },
+"em": [
+"✏️",
+"🖍️",
+"🧼"
+],
 "th": "thumbs/PRI1_u2l1.jpg"
 },
 {
@@ -11557,6 +11757,11 @@ const DATA={
 "ws": "lessons/PRI5_prep/worksheet.pdf",
 "docx": "lessons/PRI5_prep/worksheet.docx"
 },
+"em": [
+"👂",
+"🔤",
+"🖼️"
+],
 "th": "thumbs/PRI5_prep.jpg"
 },
 {
@@ -11572,6 +11777,11 @@ const DATA={
 "ws": "lessons/PRI6_u4l7/worksheet.pdf",
 "docx": "lessons/PRI6_u4l7/worksheet.docx"
 },
+"em": [
+"🧗",
+"🚵",
+"🏄"
+],
 "th": "thumbs/PRI6_u4l7.jpg"
 },
 {
@@ -11587,6 +11797,11 @@ const DATA={
 "ws": "lessons/PRI2_u4l5/worksheet.pdf",
 "docx": "lessons/PRI2_u4l5/worksheet.docx"
 },
+"em": [
+"🤴",
+"💍",
+"🎤"
+],
 "th": "thumbs/PRI2_u4l5.jpg"
 },
 {
@@ -11602,6 +11817,11 @@ const DATA={
 "ws": "lessons/PRI5_u4l1/worksheet.pdf",
 "docx": "lessons/PRI5_u4l1/worksheet.docx"
 },
+"em": [
+"🌅",
+"😴",
+"🤫"
+],
 "th": "thumbs/PRI5_u4l1.jpg"
 },
 {
@@ -11617,6 +11837,11 @@ const DATA={
 "ws": "lessons/PRI6_u4l6/worksheet.pdf",
 "docx": "lessons/PRI6_u4l6/worksheet.docx"
 },
+"em": [
+"🎆",
+"🧗",
+"🔦"
+],
 "th": "thumbs/PRI6_u4l6.jpg"
 },
 {
@@ -11632,6 +11857,11 @@ const DATA={
 "ws": "lessons/KDG2A-0059_u5l7/worksheet.pdf",
 "docx": "lessons/KDG2A-0059_u5l7/worksheet.docx"
 },
+"em": [
+"🕷️",
+"🌸",
+"🦋"
+],
 "th": "thumbs/KDG2A-0059_u5l7.jpg"
 },
 {
@@ -11647,6 +11877,11 @@ const DATA={
 "ws": "lessons/PRI3_u4l6/worksheet.pdf",
 "docx": "lessons/PRI3_u4l6/worksheet.docx"
 },
+"em": [
+"👂",
+"🧔",
+"🔱"
+],
 "th": "thumbs/PRI3_u4l6.jpg"
 },
 {
@@ -11662,6 +11897,11 @@ const DATA={
 "ws": "lessons/SECF_u6l4/worksheet.pdf",
 "docx": "lessons/SECF_u6l4/worksheet.docx"
 },
+"em": [
+"🗑️",
+"♻️",
+"🧱"
+],
 "th": "thumbs/SECF_u6l4.jpg"
 },
 {
@@ -11677,6 +11917,11 @@ const DATA={
 "ws": "lessons/KDG1-0067_u4l2/worksheet.pdf",
 "docx": "lessons/KDG1-0067_u4l2/worksheet.docx"
 },
+"em": [
+"👨",
+"👩",
+"👧"
+],
 "th": "thumbs/KDG1-0067_u4l2.jpg"
 },
 {
@@ -11692,6 +11937,11 @@ const DATA={
 "ws": "lessons/PRI1-0014_u7l1/worksheet.pdf",
 "docx": "lessons/PRI1-0014_u7l1/worksheet.docx"
 },
+"em": [
+"👨",
+"👩",
+"👧"
+],
 "th": "thumbs/PRI1-0014_u7l1.jpg"
 },
 {
@@ -11707,6 +11957,11 @@ const DATA={
 "ws": "lessons/SECF-0053_u6l3/worksheet.pdf",
 "docx": "lessons/SECF-0053_u6l3/worksheet.docx"
 },
+"em": [
+"🤩",
+"🔩",
+"📍"
+],
 "th": "thumbs/SECF-0053_u6l3.jpg"
 },
 {
@@ -11722,6 +11977,11 @@ const DATA={
 "ws": "lessons/KDG2_u5l2/worksheet.pdf",
 "docx": "lessons/KDG2_u5l2/worksheet.docx"
 },
+"em": [
+"🐰",
+"🐭",
+"🕷️"
+],
 "th": "thumbs/KDG2_u5l2.jpg"
 },
 {
@@ -11737,6 +11997,11 @@ const DATA={
 "ws": "lessons/PRI6-0037_u4l5/worksheet.pdf",
 "docx": "lessons/PRI6-0037_u4l5/worksheet.docx"
 },
+"em": [
+"🥌",
+"🧊",
+"🧹"
+],
 "th": "thumbs/PRI6-0037_u4l5.jpg"
 },
 {
@@ -11752,6 +12017,11 @@ const DATA={
 "ws": "lessons/PRI2_u4l4/worksheet.pdf",
 "docx": "lessons/PRI2_u4l4/worksheet.docx"
 },
+"em": [
+"👨‍⚕️",
+"👨‍🍳",
+"👩‍🏫"
+],
 "th": "thumbs/PRI2_u4l4.jpg"
 },
 {
@@ -11767,6 +12037,11 @@ const DATA={
 "ws": "lessons/PRI5_u3l7/worksheet.pdf",
 "docx": "lessons/PRI5_u3l7/worksheet.docx"
 },
+"em": [
+"🍭",
+"🌶️",
+"☕"
+],
 "th": "thumbs/PRI5_u3l7.jpg"
 },
 {
@@ -11782,6 +12057,11 @@ const DATA={
 "ws": "lessons/KDG2_u5l1/worksheet.pdf",
 "docx": "lessons/KDG2_u5l1/worksheet.docx"
 },
+"em": [
+"🐰",
+"🐭",
+"🕷️"
+],
 "th": "thumbs/KDG2_u5l1.jpg"
 },
 {
@@ -11797,6 +12077,11 @@ const DATA={
 "ws": "lessons/PRI6-0037_u4l4/worksheet.pdf",
 "docx": "lessons/PRI6-0037_u4l4/worksheet.docx"
 },
+"em": [
+"🧗",
+"🚵",
+"🏄"
+],
 "th": "thumbs/PRI6-0037_u4l4.jpg"
 },
 {
@@ -11812,6 +12097,11 @@ const DATA={
 "ws": "lessons/KDG2A-0059_u5l5/worksheet.pdf",
 "docx": "lessons/KDG2A-0059_u5l5/worksheet.docx"
 },
+"em": [
+"🥚",
+"🐛",
+"🦋"
+],
 "th": "thumbs/KDG2A-0059_u5l5.jpg"
 },
 {
@@ -11827,6 +12117,11 @@ const DATA={
 "ws": "lessons/PRI3-0024_u4l4/worksheet.pdf",
 "docx": "lessons/PRI3-0024_u4l4/worksheet.docx"
 },
+"em": [
+"👩‍✈️",
+"👨‍⚕️",
+"👩"
+],
 "th": "thumbs/PRI3-0024_u4l4.jpg"
 },
 {
@@ -11842,6 +12137,11 @@ const DATA={
 "ws": "lessons/SECF-0053_u6l2/worksheet.pdf",
 "docx": "lessons/SECF-0053_u6l2/worksheet.docx"
 },
+"em": [
+"🏰",
+"⛪",
+"🕌"
+],
 "th": "thumbs/SECF-0053_u6l2.jpg"
 },
 {
@@ -11857,6 +12157,9 @@ const DATA={
 "answers": "files/2026-12-26/PRI1-0014_unit6_test_day_answer_slides.html"
 },
 "x": [],
+"em": [
+"🦝"
+],
 "th": "thumbs/p1-party.jpg"
 },
 {
@@ -11872,6 +12175,11 @@ const DATA={
 "answers": "files/2026-12-23/PRI5-0033_super_senses_answer_slides.html"
 },
 "x": [],
+"em": [
+"👀",
+"👂",
+"👃"
+],
 "th": "thumbs/p5-senses.jpg"
 },
 {
@@ -11887,6 +12195,9 @@ const DATA={
 "answers": "files/2026-12-22/KDG2-0044_quiet_time_answer_slides.html"
 },
 "x": [],
+"em": [
+"🤫"
+],
 "th": "thumbs/k2-quiet.jpg"
 },
 {
@@ -11899,6 +12210,7 @@ const DATA={
 "game": "files/2026-12-22/PRI6-0037_backs_to_the_board.html"
 },
 "x": [],
+"em": [],
 "th": "thumbs/p6-backs.jpg"
 },
 {
@@ -11913,6 +12225,11 @@ const DATA={
 "docx": "files/2026-12-20/KDG2-0006_units1-4_colouring_worksheet.docx"
 },
 "x": [],
+"em": [
+"🏫",
+"🥪",
+"👀"
+],
 "th": "thumbs/k2-u14.jpg"
 },
 {
@@ -11922,12 +12239,12 @@ const DATA={
 "date": "2026-12-20",
 "words": "rabbit mouse spider bee ant sky flower tree how many",
 "f": {
-"game": "files/2026-12-20/KDG2A-0059_lets_go_outside_game.html",
-"ws": "files/2026-12-20/KDG2A-0059_lets_go_outside_worksheet.pdf",
-"docx": "files/2026-12-20/KDG2A-0059_lets_go_outside_worksheet.docx",
-"answers": "files/2026-12-20/KDG2A-0059_lets_go_outside_answer_slides.html"
+"game": "files/2026-12-20/KDG2A-0059_lets_go_outside_game.html"
 },
 "x": [],
+"em": [
+"🐝"
+],
 "th": "thumbs/k2a-outside.jpg"
 },
 {
@@ -11943,6 +12260,10 @@ const DATA={
 "answers": "files/2026-12-20/PRI3-0024_jobs_answer_slides.html"
 },
 "x": [],
+"em": [
+"👩‍✈️",
+"🔧"
+],
 "th": "thumbs/p3-jobs.jpg"
 },
 {
@@ -11957,6 +12278,9 @@ const DATA={
 "answers": "files/2026-12-20/SECF-0053_unit5_review_answer_slides.html"
 },
 "x": [],
+"em": [
+"💧"
+],
 "th": "thumbs/s-u5.jpg"
 },
 {
@@ -11971,6 +12295,9 @@ const DATA={
 "answers": "files/2026-12-19/PRI1-0014_v_w_qu_answer_slides.html"
 },
 "x": [],
+"em": [
+"👸"
+],
 "th": "thumbs/p1-vw.jpg"
 },
 {
@@ -11986,6 +12313,9 @@ const DATA={
 "answers": "files/2026-12-18/PRI1-0010_cat_tracing_answer_slides.html"
 },
 "x": [],
+"em": [
+"🐱"
+],
 "th": "thumbs/p1-cat.jpg"
 },
 {
@@ -11998,6 +12328,9 @@ const DATA={
 "game": "files/2026-12-18/PRI5-0034_leisure_survey_game.html"
 },
 "x": [],
+"em": [
+"📊"
+],
 "th": "thumbs/p5-leisure.jpg"
 },
 {
@@ -12011,6 +12344,7 @@ const DATA={
 "docx": "files/2026-12-17/KDG2-0062_units1-4_busy_pack.docx"
 },
 "x": [],
+"em": [],
 "th": "thumbs/k2-busy.jpg"
 },
 {
@@ -12026,6 +12360,9 @@ const DATA={
 "answers": "files/2026-12-16/PRI2-0022_jobs_grammar_answer_slides.html"
 },
 "x": [],
+"em": [
+"👩‍🚒"
+],
 "th": "thumbs/p2-jobs.jpg"
 },
 {
@@ -12041,6 +12378,9 @@ const DATA={
 "key": "files/2026-12-16/PRI5-0033_taste_test_answer_key.pdf"
 },
 "x": [],
+"em": [
+"👅"
+],
 "th": "thumbs/p5-taste.jpg"
 },
 {
@@ -12056,6 +12396,9 @@ const DATA={
 "key": "files/2026-12-15/PRI6-0037_unit3_review_plogging_answer_key.pdf"
 },
 "x": [],
+"em": [
+"♻️"
+],
 "th": "thumbs/p6-plog.jpg"
 },
 {
@@ -12071,6 +12414,10 @@ const DATA={
 "key": "files/2026-12-13/KDG2-0006_unit3-4_review_answer_key.pdf"
 },
 "x": [],
+"em": [
+"👀",
+"🛝"
+],
 "th": "thumbs/k2-u34.jpg"
 },
 {
@@ -12084,6 +12431,7 @@ const DATA={
 "docx": "files/2026-12-13/KDG2A-0059_animals_colour_trace.docx"
 },
 "x": [],
+"em": [],
 "th": "thumbs/k2a-animals.jpg"
 },
 {
@@ -12099,6 +12447,9 @@ const DATA={
 "key": "files/2026-12-13/PRI3-0024_unit3_review_answer_key.pdf"
 },
 "x": [],
+"em": [
+"🛒"
+],
 "th": "thumbs/p3-market.jpg"
 },
 {
@@ -12114,6 +12465,9 @@ const DATA={
 "key": "files/2026-12-13/SECF-0053_writing_mission_answer_key.pdf"
 },
 "x": [],
+"em": [
+"✍️"
+],
 "th": "thumbs/s-mission.jpg"
 },
 {
@@ -12126,6 +12480,9 @@ const DATA={
 "game": "files/2026-12-12/Duck_Race.html"
 },
 "x": [],
+"em": [
+"🦆"
+],
 "th": "thumbs/duck.jpg"
 },
 {
@@ -12145,6 +12502,9 @@ const DATA={
 "files/2026-12-12/PRI1_story_answer_key.docx"
 ]
 ],
+"em": [
+"🦝"
+],
 "th": "thumbs/p1-story.jpg"
 },
 {
@@ -12161,6 +12521,9 @@ const DATA={
 "key": "files/2026-12-12/SECF_past_answer_key.pdf"
 },
 "x": [],
+"em": [
+"🕰️"
+],
 "th": "thumbs/s-past.jpg"
 },
 {
@@ -12175,6 +12538,9 @@ const DATA={
 "docx": "files/2026-12-08/KDG2-0044_playground_weather_worksheet.docx"
 },
 "x": [],
+"em": [
+"🛝"
+],
 "th": "thumbs/k2-play.jpg"
 },
 {
@@ -12191,6 +12557,7 @@ const DATA={
 "key": "files/2026-12-08/PRI6_after_school_answer_key.pdf"
 },
 "x": [],
+"em": [],
 "th": "thumbs/p6-after.jpg"
 },
 {
@@ -12207,6 +12574,9 @@ const DATA={
 "pptx": "files/2026-12-06/KDG2A_traffic_slides.pptx"
 },
 "x": [],
+"em": [
+"🚦"
+],
 "th": "thumbs/k2a-traffic.jpg"
 },
 {
@@ -12222,6 +12592,9 @@ const DATA={
 "answers": "files/2026-12-06/SECF_plastic_answer_slides.html"
 },
 "x": [],
+"em": [
+"🌊"
+],
 "th": "thumbs/s-plastic.jpg"
 },
 {
@@ -12240,6 +12613,9 @@ const DATA={
 "Answer key (Word)",
 "files/2026-12-05/PRI1_picnic_answer_key.docx"
 ]
+],
+"em": [
+"🧺"
 ],
 "th": "thumbs/p1-picnic.jpg"
 },
@@ -12273,6 +12649,9 @@ const DATA={
 "files/2026-12-05/SECF_example_poster.html"
 ]
 ],
+"em": [
+"💧"
+],
 "th": "thumbs/s-water.jpg"
 },
 {
@@ -12293,6 +12672,9 @@ const DATA={
 "files/2026-12-04/PRI1_worksheet.pdf"
 ]
 ],
+"em": [
+"🧸"
+],
 "th": "thumbs/p1-toys.jpg"
 },
 {
@@ -12308,6 +12690,9 @@ const DATA={
 "answers": "files/2026-12-04/PRI5_worksheet_answers.html"
 },
 "x": [],
+"em": [
+"📅"
+],
 "th": "thumbs/p5-often.jpg"
 },
 {
@@ -12320,6 +12705,9 @@ const DATA={
 "game": "files/2026-12-03/KDG2_game.html"
 },
 "x": [],
+"em": [
+"🎈"
+],
 "th": "thumbs/k2-count.jpg"
 },
 {
@@ -12339,6 +12727,7 @@ const DATA={
 "files/2026-12-03/PRI6_letter_chain.html"
 ]
 ],
+"em": [],
 "th": "thumbs/p6-spare.jpg"
 },
 {
@@ -12353,6 +12742,7 @@ const DATA={
 "docx": "files/2026-12-02/PRI2_worksheet.docx"
 },
 "x": [],
+"em": [],
 "th": "thumbs/p2-this.jpg"
 },
 {
@@ -12367,6 +12757,7 @@ const DATA={
 "docx": "files/2026-12-02/PRI5_worksheet.docx"
 },
 "x": [],
+"em": [],
 "th": "thumbs/p5-buffet.jpg"
 }
 ]
