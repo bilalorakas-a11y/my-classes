@@ -1,5 +1,5 @@
 const DATA={
-"updated": "27 Dec 2026, 09:35",
+"updated": "27 Dec 2026, 09:40",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -925,6 +925,2398 @@ const DATA={
 "mats": [
 "SECF_u7l3"
 ]
+},
+{
+"date": "2027-02-02",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 2 · Let's Learn · SB 10, AB 58",
+"title": "Where's Coco? 🔍",
+"words": "bedroom, bathroom, living room, kitchen",
+"mats": [
+"KDG2_u6l2"
+]
+},
+{
+"date": "2027-02-02",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 1 · Time · SB 1-2, AB 63",
+"title": "Time",
+"words": "seven o'clock, ten past seven, quarter past seven, half past seven, quarter to seven, ten to eleven",
+"mats": []
+},
+{
+"date": "2027-02-03",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Reader 2",
+"title": "Reader 2",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-03",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Cambridge Test Preparation (Listening and Speaking)",
+"title": "Exam Heroes: Listening & Speaking 🎧",
+"words": "listen, spell, picture, different, answer, story, number, clock",
+"mats": [
+"PRI5_prep"
+]
+},
+{
+"date": "2027-02-04",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 2 · Daily Activities · SB 3-4, AB 65",
+"title": "Daily Activities",
+"words": "talk on the phone, surf the internet, vacuum the floor, get dressed, make my bed, have a bath",
+"mats": []
+},
+{
+"date": "2027-02-06",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 8 · Lesson 4 · Wrap Up · SB 39-40, AB 93",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-06",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 4 · Video & Grammar 2 · SB 122-124",
+"title": "Video & Grammar 2",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-07",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 6 · Lesson 8 · Let's Count · SB 15, AB 62",
+"title": "Let's Count",
+"words": "1 to 10, bed, chair, sofa, fridge, bath",
+"mats": []
+},
+{
+"date": "2027-02-07",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 5 · Lesson 3 · Story · SB 5-6, AB 59",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-07",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 6 · Lesson 3 · Review · SB 9-10",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-07",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 5 · Writing & Mission · SB 125-126",
+"title": "Writing & Mission",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-09",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 4 · Let's Read · SB 11, AB 59",
+"title": "Sounds: qu, v, w 🌊",
+"words": "queen, quiet, van, violin, water, window, yes, no",
+"mats": [
+"KDG2_u6l4"
+]
+},
+{
+"date": "2027-02-09",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 3 · Reading · SB 5-6, AB 67",
+"title": "Reading",
+"words": "chat, arrive, school bell",
+"mats": []
+},
+{
+"date": "2027-02-11",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 5 · Project · SB 12, AB 60",
+"title": "Project",
+"words": "garden, house, outside, inside",
+"mats": []
+},
+{
+"date": "2027-02-11",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 4 · Wrap Up · SB 7-8, AB 69",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-12",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 3 · Lesson 1 · Fruit and Vegetables · SB 25-26, AB 77",
+"title": "Fruit and Vegetables",
+"words": "apple, orange, banana, carrot, onion, potato",
+"mats": []
+},
+{
+"date": "2027-02-12",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 5 · Lesson 4 · Wrap Up · SB 7-8, AB 65",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-13",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 5 · Lesson 2 · Let's Learn · SB 12, AB 60",
+"title": "Let's Learn",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-13",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 8 · Lesson 6 · Grammar & Phonics · SB 42",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-13",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 6 · Literacy Builder · SB 128-129",
+"title": "Literacy Builder",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-14",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Real World 2 · SB 17-18, AB 63-64",
+"title": "Real World 2",
+"words": "park, trees, flowers, sky, butterfly, blue, black, green, playground, slide, climbing frame",
+"mats": []
+},
+{
+"date": "2027-02-14",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 5 · Lesson 5 · Skills Up! & Phonics · SB 9",
+"title": "Skills Up! & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-14",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 6 · Lesson 5 · Project · SB 12, AB 60",
+"title": "Project",
+"words": "garden, house, outside, inside",
+"mats": []
+},
+{
+"date": "2027-02-14",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 7 · Reflection & Unit Test",
+"title": "Reflection & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-16",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 6 · Story Time 1 · SB 13",
+"title": "Story Time 1",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-16",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 5 · Skills Up! Reading & Writing · SB 9",
+"title": "Skills Up! Reading & Writing",
+"words": "finish, barely, complete, forever, mess, bedtime",
+"mats": []
+},
+{
+"date": "2027-02-17",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 5 · Lesson 2 · Daily Activities · SB 3-4, AB 59",
+"title": "Daily Activities",
+"words": "get up, have breakfast, go to school, have lunch, have dinner, go to bed",
+"mats": []
+},
+{
+"date": "2027-02-17",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "P5A Listening, Reading & Writing Test",
+"title": "Test Day Warm-up: Units 3 and 4 💪",
+"words": "cereal, fried rice, sour, spicy, walk quickly, speak quietly, play board games, once a week",
+"mats": [
+"PRI5_lrw"
+]
+},
+{
+"date": "2027-02-18",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 7 · Story Time 2 · SB 14, AB 61",
+"title": "Story Time 2",
+"words": "house, bed, living room, sofa, bedroom, fridge, kitchen, bathroom, bath, garden, outside",
+"mats": []
+},
+{
+"date": "2027-02-18",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 6 · Skills Up! Grammar & Review · SB 10",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-19",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 3 · Lesson 3 · Story · SB 29-30, AB 81",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-19",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 5 · Lesson 6 · Skills Up! Grammar & Review · SB 10",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-20",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 5 · Lesson 4 · Let's Read · SB 13, AB 61",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-20",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Review 4 (Units 7-8) · SB 43-44, AB 97",
+"title": "Review 4 (Units 7-8)",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-20",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 1 · Unit Opener & Vocabulary · SB 130-134",
+"title": "Unit Opener & Vocabulary",
+"words": "airport, arrive, boat, flight, gift, hotel, leave, pack, public transport …",
+"mats": []
+},
+{
+"date": "2027-02-21",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 7 · Lesson 2 · Let's Learn · SB 20, AB 66",
+"title": "Let's Learn",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-21",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 5 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-21",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 6 · Lesson 7 · Story Time 2 · SB 14, AB 61",
+"title": "Story Time 2",
+"words": "house, bed, living room, sofa, bedroom, fridge, kitchen, bathroom, bath, garden, outside",
+"mats": []
+},
+{
+"date": "2027-02-21",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 2 · Speaking & Grammar 1 · SB 135-137",
+"title": "Speaking & Grammar 1",
+"words": "beach, cave, island, valley",
+"mats": []
+},
+{
+"date": "2027-02-23",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 8 · Let's Count · SB 15, AB 62",
+"title": "Let's Count",
+"words": "1 to 10, bed, chair, sofa, fridge, bath",
+"mats": []
+},
+{
+"date": "2027-02-23",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 5 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-24",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 5 · Lesson 4 · Wrap Up · SB 7-8, AB 63",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-24",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Reader 2",
+"title": "Echo and Narcissus 🌼",
+"words": "echo, handsome, forest, repeat, pool, reflection, lonely, flower",
+"mats": [
+"PRI5_echo"
+]
+},
+{
+"date": "2027-02-25",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 9 · Review & Unit Test · SB 16",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-25",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 1 · Activities · SB 11-12, AB 73",
+"title": "Activities",
+"words": "visit my cousin, go on a picnic, eat at a restaurant, watch a magic show, play video games, hang out with my friends",
+"mats": []
+},
+{
+"date": "2027-02-26",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 3 · Lesson 5 · Skills Up! & Phonics · SB 33",
+"title": "Skills Up! & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-26",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 6 · Lesson 1 · Tourist Attractions · SB 11-12, AB 69",
+"title": "Tourist Attractions",
+"words": "the Colosseum, the Taj Mahal, the Eiffel Tower, the Great Wall of China, the Sydney Opera House, the Empire State Building",
+"mats": []
+},
+{
+"date": "2027-02-27",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 5 · Lesson 6 · Story Time · SB 15-16, AB 63",
+"title": "Story Time",
+"words": "grandma, wolf, eyes, ears, teeth",
+"mats": []
+},
+{
+"date": "2027-02-27",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "P1B Speaking Test",
+"title": "P1B Speaking Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-27",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 3 · Reading · SB 138-139",
+"title": "Reading",
+"words": "equipment, pull, sledge, tent",
+"mats": []
+},
+{
+"date": "2027-02-28",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 7 · Lesson 4 · Let's Read · SB 21, AB 67",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-28",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 6 · Lesson 2 · Clothes · SB 13-14, AB 67",
+"title": "Clothes",
+"words": "T-shirt, trousers, scarf, skirt, dress, jacket, socks, trainers",
+"mats": []
+},
+{
+"date": "2027-02-28",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 6 · Lesson 9 · Review & Unit Test · SB 16",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-02-28",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 4 · Video & Grammar 2 · SB 140-142",
+"title": "Video & Grammar 2",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-02",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Real World 2 · SB 17-18, AB 63-64",
+"title": "Real World 2",
+"words": "park, trees, flowers, sky, butterfly, blue, black, green, playground, slide, climbing frame",
+"mats": []
+},
+{
+"date": "2027-03-02",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 2 · Activities · SB 13-14, AB 75",
+"title": "Activities",
+"words": "practise the flute, wash the car, see a play, fly a kite, go fishing, have a dance lesson",
+"mats": []
+},
+{
+"date": "2027-03-03",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 5 · Lesson 6 · Grammar & Phonics · SB 10",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-03",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 5 · Lesson 2 · International Foods · SB 3-4, AB 61",
+"title": "International Foods 🌮",
+"words": "kebabs, curry, dim sum, bulgogi, rice noodles, fish and chips, pasta, tacos",
+"mats": [
+"PRI5_u5l2"
+]
+},
+{
+"date": "2027-03-04",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 1 · Vocabulary · SB 19, AB 65",
+"title": "Vocabulary",
+"words": "happy, sad, hot, cold, hungry, thirsty, excited, tired",
+"mats": []
+},
+{
+"date": "2027-03-04",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 3 · Reading · SB 15-16, AB 77",
+"title": "Reading",
+"words": "reply, look forward to, earn",
+"mats": []
+},
+{
+"date": "2027-03-05",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 3 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-05",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 6 · Lesson 3 · Reading · SB 15-16, AB 73",
+"title": "Reading",
+"words": "huge, gets lost, tasty",
+"mats": []
+},
+{
+"date": "2027-03-06",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 5 · Lesson 8 · Review & Unit Test · SB 18",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-06",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Reader 3",
+"title": "Reader 3",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-06",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 5 · Writing & Mission · SB 143-144",
+"title": "Writing & Mission",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-07",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 7 · Lesson 6 · Story Time 1 · SB 23",
+"title": "Story Time 1",
+"words": "angry, sad, scared, surprised, hungry, thirsty, hot, cold, happy",
+"mats": []
+},
+{
+"date": "2027-03-07",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 6 · Lesson 4 · Wrap Up · SB 17-18, AB 71",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-07",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 7 · Lesson 1 · Vocabulary · SB 19, AB 65",
+"title": "Vocabulary",
+"words": "happy, sad, hot, cold, hungry, thirsty, excited, tired",
+"mats": []
+},
+{
+"date": "2027-03-07",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 6 · Literacy Builder · SB 146-147",
+"title": "Literacy Builder",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-09",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 2 · Let's Learn · SB 20, AB 66",
+"title": "Let's Learn",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-09",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 4 · Wrap Up · SB 17-18, AB 79",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-10",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 6 · Lesson 1 · Instruments · SB 11-12, AB 67",
+"title": "Instruments",
+"words": "guitar, flute, violin, cello, piano, drums",
+"mats": []
+},
+{
+"date": "2027-03-10",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 5 · Lesson 4 · Wrap Up · SB 7-8, AB 65",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-11",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 3 · Review · SB 19-20",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-11",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 5 · Skills Up! Reading & Writing · SB 19",
+"title": "Skills Up! Reading & Writing",
+"words": "teenager, common, rest, follow, least, musical",
+"mats": []
+},
+{
+"date": "2027-03-12",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 4 · Lesson 2 · Zoo Animals · SB 37-38, AB 89",
+"title": "Zoo Animals",
+"words": "monkeys, bears, elephants, lions, zebras, giraffes",
+"mats": []
+},
+{
+"date": "2027-03-12",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 6 · Lesson 5 · Skills Up! Reading & Writing · SB 19",
+"title": "Skills Up! Reading & Writing",
+"words": "adult, length, Ferris wheel, capsule, bench, wheelchair",
+"mats": []
+},
+{
+"date": "2027-03-13",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 6 · Lesson 2 · Let's Learn · SB 20, AB 66",
+"title": "Let's Learn",
+"words": "I like dogs. I don't like hamsters.",
+"mats": []
+},
+{
+"date": "2027-03-13",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 8 · Lesson 7 · Reflection & Unit Test",
+"title": "Reflection & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-14",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 7 · Lesson 8 · Let's Count · SB 25, AB 70",
+"title": "Let's Count",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-14",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 6 · Lesson 6 · Grammar & Phonics · SB 20",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-14",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 7 · Lesson 3 · Review · SB 19-20",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-14",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Cambridge Test Preparation",
+"title": "Cambridge Test Preparation",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-16",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 4 · Let's Read · SB 21, AB 67",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-16",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 6 · Skills Up! Grammar & Review · SB 20",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-17",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 6 · Lesson 3 · Story · SB 15-16, AB 71",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-17",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 5 · Lesson 6 · Skills Up! Grammar & Review · SB 10",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-18",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 5 · Project · SB 22, AB 68",
+"title": "Project",
+"words": "angry, surprised, scared",
+"mats": []
+},
+{
+"date": "2027-03-18",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 6 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-19",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 4 · Lesson 4 · Wrap Up · SB 41-42, AB 93",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-19",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 6 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-20",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 6 · Lesson 4 · Let's Read · SB 21, AB 67",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-20",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Foundation B Speaking Test",
+"title": "Foundation B Speaking Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-21",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 8 · Lesson 1 · Vocabulary · SB 27, AB 71",
+"title": "Vocabulary",
+"words": "monkey, lion, giraffe, hippo, elephant, ostrich, tiger, crocodile",
+"mats": []
+},
+{
+"date": "2027-03-21",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Review 3 · SB 21-22, AB 75",
+"title": "Review 3",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-21",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 7 · Lesson 5 · Project · SB 22, AB 68",
+"title": "Project",
+"words": "angry, surprised, scared",
+"mats": []
+},
+{
+"date": "2027-03-21",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Foundation B Listening, Reading & Writing Test",
+"title": "Foundation B Listening, Reading & Writing Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-23",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 6 · Story Time 1 · SB 23",
+"title": "Story Time 1",
+"words": "angry, sad, scared, surprised, hungry, thirsty, hot, cold, happy",
+"mats": []
+},
+{
+"date": "2027-03-23",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Review 3 · SB 21-22, AB 83",
+"title": "Review 3",
+"words": "possibly, make plans, community centre",
+"mats": []
+},
+{
+"date": "2027-03-24",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 6 · Lesson 5 · Skills Up! & Phonics · SB 19",
+"title": "Skills Up! & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-24",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 6 · Lesson 1 · Tourist Attractions · SB 11-12, AB 69",
+"title": "Tourist Attractions",
+"words": "the Colosseum, the Taj Mahal, the Eiffel Tower, the Great Wall of China, the Sydney Opera House, the Empire State Building",
+"mats": []
+},
+{
+"date": "2027-03-25",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 7 · Story Time 2 · SB 24, AB 69",
+"title": "Story Time 2",
+"words": "angry, sad, scared, surprised, hungry, thirsty, hot, cold, happy",
+"mats": []
+},
+{
+"date": "2027-03-25",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 1 · Events · SB 23-24, AB 85",
+"title": "Events",
+"words": "become class captain, argue with my friend, get a bad mark, lose my textbook, pass my maths test, win my football game",
+"mats": []
+},
+{
+"date": "2027-03-26",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 4 · Lesson 6 · Grammar & Phonics · SB 44",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-26",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 7 · Lesson 1 · Before the Picnic · SB 23-24, AB 81",
+"title": "Before the Picnic",
+"words": "a tin of tuna, tins of soup, a bag of marshmallows, bags of crisps, a piece of watermelon, pieces of pie, a bottle of water, bottles of orange juice",
+"mats": []
+},
+{
+"date": "2027-03-27",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 6 · Lesson 6 · Story Time · SB 23-24, AB 69",
+"title": "Story Time",
+"words": "dogs, cats, birds, fish",
+"mats": []
+},
+{
+"date": "2027-03-27",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Project 4A: Help Wanted Ad",
+"title": "Project 4A: Help Wanted Ad",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-28",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 8 · Lesson 3 · Review · SB 27-28, AB 71-72",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-28",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 7 · Lesson 2 · Class Activities · SB 25-26, AB 79",
+"title": "Class Activities",
+"words": "paint pictures, solve maths problems, do experiments, sing songs, read maps, play sports",
+"mats": []
+},
+{
+"date": "2027-03-28",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 7 · Lesson 7 · Story Time 2 · SB 24, AB 69",
+"title": "Story Time 2",
+"words": "angry, sad, scared, surprised, hungry, thirsty, hot, cold, happy",
+"mats": []
+},
+{
+"date": "2027-03-28",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Project 4B: Help Wanted Ad",
+"title": "Project 4B: Help Wanted Ad",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-30",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 8 · Let's Count · SB 25, AB 70",
+"title": "Let's Count",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-30",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 2 · Feelings · SB 25-26, AB 87",
+"title": "Feelings",
+"words": "relieved, anxious, proud, depressed, confident, upset",
+"mats": []
+},
+{
+"date": "2027-03-31",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 6 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-03-31",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 6 · Lesson 3 · Reading · SB 15-16, AB 73",
+"title": "Reading",
+"words": "huge, gets lost, tasty",
+"mats": []
+},
+{
+"date": "2027-04-01",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 7 · Lesson 9 · Review & Unit Test · SB 26",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-01",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 3 · Reading · SB 27-28, AB 89",
+"title": "Reading",
+"words": "sigh, wonderful, anymore",
+"mats": []
+},
+{
+"date": "2027-04-02",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Review 2 (Units 3-4) · SB 45-46, AB 97",
+"title": "Review 2 (Units 3-4)",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-02",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 7 · Lesson 3 · Reading · SB 27-28, AB 85",
+"title": "Reading",
+"words": "meal, picnic basket, a loaf of bread",
+"mats": []
+},
+{
+"date": "2027-04-03",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 6 · Lesson 8 · Review & Unit Test · SB 26",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-03",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "EOCC",
+"title": "EOCC",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-04",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 8 · Lesson 5 · Project · SB 30, AB 74",
+"title": "Project",
+"words": "fur, scales, feathers",
+"mats": []
+},
+{
+"date": "2027-04-04",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 7 · Lesson 4 · Wrap Up · SB 29-30, AB 83",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-04",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 7 · Lesson 9 · Review & Unit Test · SB 26",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-06",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 1 · Vocabulary · SB 27, AB 71",
+"title": "Vocabulary",
+"words": "monkey, lion, giraffe, hippo, elephant, ostrich, tiger, crocodile",
+"mats": []
+},
+{
+"date": "2027-04-06",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 4 · Wrap Up · SB 29-30, AB 91",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-07",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 7 · Lesson 1 · At Home · SB 23-24, AB 79",
+"title": "At Home",
+"words": "study, draw, talk, drink, eat, write",
+"mats": []
+},
+{
+"date": "2027-04-07",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 6 · Lesson 5 · Skills Up! Reading & Writing · SB 19",
+"title": "Skills Up! Reading & Writing",
+"words": "adult, length, Ferris wheel, capsule, bench, wheelchair",
+"mats": []
+},
+{
+"date": "2027-04-08",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 2 · Let's Learn · SB 28, AB 72",
+"title": "Let's Learn",
+"words": "legs, stripes",
+"mats": []
+},
+{
+"date": "2027-04-08",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 5 · Skills Up! Reading & Writing · SB 31",
+"title": "Skills Up! Reading & Writing",
+"words": "programmer, device, develop, application, shake, worldwide",
+"mats": []
+},
+{
+"date": "2027-04-09",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "P1A Speaking Test",
+"title": "P1A Speaking Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-09",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 7 · Lesson 5 · Skills Up! Reading & Writing · SB 31",
+"title": "Skills Up! Reading & Writing",
+"words": "fridge, lemon, cherry tomato, plum, jug, vegetable",
+"mats": []
+},
+{
+"date": "2027-04-10",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 7 · Lesson 1 · Vocabulary · SB 27, AB 71",
+"title": "Vocabulary",
+"words": "cucumber, tomatoes, carrots, sandwich, pizza, yogurt",
+"mats": []
+},
+{
+"date": "2027-04-11",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 8 · Lesson 7 · Story Time 2 · SB 32, AB 75",
+"title": "Story Time 2",
+"words": "ostrich, scales, crocodile, fur, lion, feathers, babies",
+"mats": []
+},
+{
+"date": "2027-04-11",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 7 · Lesson 6 · Grammar & Phonics · SB 32",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-11",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 8 · Lesson 2 · Let's Learn · SB 28, AB 72",
+"title": "Let's Learn",
+"words": "legs, stripes",
+"mats": []
+},
+{
+"date": "2027-04-13",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 3 · Review · SB 27-28, AB 71-72",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-13",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 6 · Skills Up! Grammar & Review · SB 32",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-14",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 7 · Lesson 3 · Story · SB 27-28, AB 83",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-14",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 6 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-15",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 4 · Let's Read · SB 29, AB 73",
+"title": "Let's Read",
+"words": "cat, leg, bin, dog, sun",
+"mats": []
+},
+{
+"date": "2027-04-15",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 7 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-17",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 7 · Lesson 3 · Lesson 1 & 2 Review · SB 27-28",
+"title": "Lesson 1 & 2 Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-18",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 8 · Lesson 9 · Review & Unit Test · SB 34",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-18",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-18",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 8 · Lesson 4 · Let's Read · SB 29, AB 73",
+"title": "Let's Read",
+"words": "cat, leg, bin, dog, sun",
+"mats": []
+},
+{
+"date": "2027-04-20",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 5 · Project · SB 30, AB 74",
+"title": "Project",
+"words": "fur, scales, feathers",
+"mats": []
+},
+{
+"date": "2027-04-20",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 1 · In the Classroom · SB 33-34, AB 95",
+"title": "In the Classroom",
+"words": "wipe the board, take the test, write my book report, give my speech, hand in my homework, do my group project",
+"mats": []
+},
+{
+"date": "2027-04-21",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 7 · Lesson 4 · Wrap Up · SB 29-30, AB 85",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-21",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-22",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 6 · Story Time 1 · SB 31",
+"title": "Story Time 1",
+"words": "ostrich, scales, crocodile, fur, lion, feathers, babies",
+"mats": []
+},
+{
+"date": "2027-04-22",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 2 · At Home · SB 35-36, AB 97",
+"title": "At Home",
+"words": "plant flowers, cook dinner, sweep the floor, study for the test, shop online, organise my wardrobe",
+"mats": []
+},
+{
+"date": "2027-04-23",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Reader 2",
+"title": "Reader 2",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-23",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 8 · Lesson 1 · Animals · SB 33-34, AB 91",
+"title": "Animals",
+"words": "large, small, fast, slow, heavy, light",
+"mats": []
+},
+{
+"date": "2027-04-24",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 7 · Lesson 5 · Project · SB 30, AB 74",
+"title": "Project",
+"words": "bread, egg, cheese",
+"mats": []
+},
+{
+"date": "2027-04-25",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 9 · Lesson 2 · Let's Learn · SB 36, AB 78",
+"title": "Let's Learn",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-25",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 8 · Lesson 3 · Story · SB 37-38, AB 91",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-25",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 8 · Lesson 6 · Story Time 1 · SB 31",
+"title": "Story Time 1",
+"words": "ostrich, scales, crocodile, fur, lion, feathers, babies",
+"mats": []
+},
+{
+"date": "2027-04-27",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 7 · Story Time 2 · SB 32, AB 75",
+"title": "Story Time 2",
+"words": "ostrich, scales, crocodile, fur, lion, feathers, babies",
+"mats": []
+},
+{
+"date": "2027-04-27",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 3 · Reading · SB 37-38, AB 99",
+"title": "Reading",
+"words": "Texting in English",
+"mats": []
+},
+{
+"date": "2027-04-28",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 7 · Lesson 6 · Grammar & Phonics · SB 32",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-04-28",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 7 · Lesson 2 · During the Picnic · SB 25-26, AB 83",
+"title": "During the Picnic",
+"words": "a lot of cherries, a few olives, a lot of burgers, a few chips, a lot of popcorn, a little pudding, a lot of iced tea, a little kiwi juice",
+"mats": []
+},
+{
+"date": "2027-04-29",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 8 · Let's Count · SB 33, AB 76",
+"title": "Let's Count",
+"words": "1 to 6, monkey, lion, giraffe, hippo, tiger, ostrich, crocodile",
+"mats": []
+},
+{
+"date": "2027-04-29",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 4 · Wrap Up · SB 39-40, AB 101",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-02",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 9 · Lesson 4 · Let's Read · SB 37, AB 79",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-02",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 8 · Lesson 5 · Skills Up! & Phonics · SB 41",
+"title": "Skills Up! & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-02",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 8 · Lesson 8 · Let's Count · SB 33, AB 76",
+"title": "Let's Count",
+"words": "1 to 6, monkey, lion, giraffe, hippo, tiger, ostrich, crocodile",
+"mats": []
+},
+{
+"date": "2027-05-04",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 8 · Lesson 9 · Review & Unit Test · SB 34",
+"title": "Review & Unit Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-04",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 5 · Skills Up! Reading & Writing · SB 41",
+"title": "Skills Up! Reading & Writing",
+"words": "technology, scene, replace, extremely, flexible, fold",
+"mats": []
+},
+{
+"date": "2027-05-05",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 7 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-05",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 7 · Lesson 3 · Reading · SB 27-28, AB 85",
+"title": "Reading",
+"words": "meal, picnic basket, a loaf of bread",
+"mats": []
+},
+{
+"date": "2027-05-06",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 1 · Vocabulary · SB 35, AB 77",
+"title": "Vocabulary",
+"words": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, birthday",
+"mats": []
+},
+{
+"date": "2027-05-06",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 6 · Skills Up! Grammar & Review · SB 42",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-07",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 5 · Lesson 3 · Story · SB 5-6, AB 59",
+"title": "Story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-07",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 8 · Lesson 4 · Wrap Up · SB 39-40, AB 97",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-08",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 7 · Lesson 7 · Let's Count · SB 33, AB 76",
+"title": "Let's Count",
+"words": "1 to 8",
+"mats": []
+},
+{
+"date": "2027-05-09",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 9 · Lesson 6 · Story Time · SB 39-40, AB 81",
+"title": "Story Time",
+"words": "Saturday, birthday, balloon, candle, surprise",
+"mats": []
+},
+{
+"date": "2027-05-09",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 8 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-09",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 9 · Lesson 1 · Vocabulary · SB 35, AB 77",
+"title": "Vocabulary",
+"words": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, birthday",
+"mats": []
+},
+{
+"date": "2027-05-11",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-11",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Unit 8 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-12",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 8 · Lesson 2 · Rooms · SB 35-36, AB 91",
+"title": "Rooms",
+"words": "bedroom, kitchen, living room, bathroom, attic, garage",
+"mats": []
+},
+{
+"date": "2027-05-12",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 7 · Lesson 5 · Skills Up! Reading & Writing · SB 31",
+"title": "Skills Up! Reading & Writing",
+"words": "fridge, lemon, cherry tomato, plum, jug, vegetable",
+"mats": []
+},
+{
+"date": "2027-05-13",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 3 · Review · SB 35-36, AB 77-78",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-13",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Review 4 · SB 43-44, AB 105",
+"title": "Review 4",
+"words": "diligent, term, improve",
+"mats": []
+},
+{
+"date": "2027-05-14",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 5 · Lesson 5 · Skills Up! & Phonics · SB 9",
+"title": "Skills Up! & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-14",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 8 · Lesson 6 · Skills Up! Grammar & Review · SB 42",
+"title": "Skills Up! Grammar & Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-15",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 8 · Lesson 1 · Vocabulary · SB 35, AB 77",
+"title": "Vocabulary",
+"words": "trousers, skirt, t-shirt, dress, jumper, shorts",
+"mats": []
+},
+{
+"date": "2027-05-16",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 9 · Lesson 8 · Review & Unit Test · SB 42, AB 83",
+"title": "Review & Unit Test",
+"words": "days of the week, cake, candles, balloons, presents, happy, tiger",
+"mats": []
+},
+{
+"date": "2027-05-16",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Cambridge Test Preparation (Reading and Writing)",
+"title": "Cambridge Test Preparation (Reading and Writing)",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-16",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 9 · Lesson 3 · Review · SB 35-36, AB 77-78",
+"title": "Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-18",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 4 · Let's Read · SB 37, AB 79",
+"title": "Let's Read",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-18",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Cambridge Test Preparation (Reading and Writing)",
+"title": "Cambridge Test Preparation (Reading and Writing)",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-19",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 8 · Lesson 4 · Wrap Up · SB 39-40, AB 95",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-19",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 7 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-20",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 5 · Project · SB 38, AB 80",
+"title": "Project",
+"words": "balloons, candles, presents, card",
+"mats": []
+},
+{
+"date": "2027-05-20",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "P6B Speaking Test",
+"title": "P6B Speaking Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-21",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 5 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Project Gallery (Unit Test) & Video",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-21",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Review 4 · SB 43-44, AB 101",
+"title": "Review 4",
+"words": "decide, seal, pretzel",
+"mats": []
+},
+{
+"date": "2027-05-22",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 8 · Lesson 3 · Lesson 1 & 2 Review · SB 35-36",
+"title": "Lesson 1 & 2 Review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-23",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "P3B Listening, Reading & Writing Test",
+"title": "P3B Listening, Reading & Writing Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-23",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 9 · Lesson 5 · Project · SB 38, AB 80",
+"title": "Project",
+"words": "balloons, candles, presents, card",
+"mats": []
+},
+{
+"date": "2027-05-25",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-25",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-26",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 8 · Lesson 6 · Grammar & Phonics · SB 42",
+"title": "Grammar & Phonics",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-26",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-27",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 7 · Let's Count · SB 41, AB 82",
+"title": "Let's Count",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-27",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-05-28",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 6 · Lesson 2 · Food · SB 13-14, AB 67",
+"title": "Food",
+"words": "biscuit, biscuits, sandwich, sandwiches, peach, peaches",
+"mats": []
+},
+{
+"date": "2027-05-29",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 8 · Lesson 5 · Project · SB 38, AB 80",
+"title": "Project",
+"words": "winter, summer, hat, coat",
+"mats": []
+},
+{
+"date": "2027-05-30",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 9 · Lesson 7 · Let's Count · SB 41, AB 82",
+"title": "Let's Count",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-01",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 9 · Lesson 8 · Review & Unit Test · SB 42, AB 83",
+"title": "Review & Unit Test",
+"words": "days of the week, cake, candles, balloons, presents, happy, tiger",
+"mats": []
+},
+{
+"date": "2027-06-01",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Reader 4",
+"title": "Reader 4",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-02",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 8 · Lesson 4 · Wrap Up · SB 39-40, AB 97",
+"title": "Wrap Up",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-03",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Real World 3 & Speaking Test · SB 43-44, AB 84",
+"title": "Real World 3 & Speaking Test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-03",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "EOCC",
+"title": "EOCC",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-04",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-05",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-06",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-08",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-09",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-10",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-11",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-12",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-16",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-18",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-19",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-23",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-25",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-26",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-06-30",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-02",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-07",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-09",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-16",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-23",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-07-30",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-08-06",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Lesson not in Apollo yet",
+"title": "Not in Apollo yet",
+"words": "",
+"mats": []
 }
 ],
 "materials": [
@@ -963,7 +3355,7 @@ const DATA={
 "cls": "KDG1",
 "title": "Hello! This Is My Family 👋",
 "date": "2027-01-30",
-"words": "family, mummy, daddy, ball, doll, teddy, red, blue, yellow, green",
+"words": "family, mummy, daddy, sister, grandma, grandpa, ball, doll, teddy, red, blue, yellow, green, purple, orange",
 "f": {
 "game": "lessons/KDG1_rw2/game.html",
 "slides": "lessons/KDG1_rw2/slides.html",
@@ -1143,7 +3535,7 @@ const DATA={
 "cls": "PRI1",
 "title": "Unit 7 Test Day: What Can You Do? 🌟",
 "date": "2027-01-23",
-"words": "mum, dad, grandma, grandpa, swim, drive, cook, read, wink, ride a bike",
+"words": "mother, father, sister, brother, grandmother, grandfather, swim, drive, cook, read, wink, ride a bike",
 "f": {
 "game": "lessons/PRI1_u7l7/game.html",
 "slides": "lessons/PRI1_u7l7/slides.html",
