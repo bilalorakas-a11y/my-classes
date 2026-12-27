@@ -1,5 +1,5 @@
 const DATA={
-"updated": "27 Dec 2026, 09:05",
+"updated": "27 Dec 2026, 09:24",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -58,6 +58,7 @@ const DATA={
 "title": "Let's go outside: new words",
 "words": "rabbit, mouse, spider, bee, ant, sky, flower, tree",
 "mats": [
+"KDG2_u5l1",
 "k2a-outside"
 ]
 },
@@ -83,6 +84,7 @@ const DATA={
 "title": "Jobs",
 "words": "Is he a doctor? · Homework: AB 96, PG Step 4",
 "mats": [
+"PRI2_u4l4",
 "p2-jobs"
 ]
 },
@@ -95,6 +97,7 @@ const DATA={
 "title": "Unit 3 test day: food and senses",
 "words": "Favourite foods, a farmers' market, a drinks menu",
 "mats": [
+"PRI5_u3l7",
 "p5-senses",
 "p5-taste"
 ]
@@ -108,6 +111,7 @@ const DATA={
 "title": "How many spiders are there?",
 "words": "Look! There's a spider. How many spiders are there? There are nine. There's one.",
 "mats": [
+"KDG2_u5l2",
 "k2a-outside"
 ]
 },
@@ -179,7 +183,9 @@ const DATA={
 "lesson": "Unit 4 · Lesson 6 · Grammar & Phonics · SB 44, PB 126-128",
 "title": "Phonics: ear, air",
 "words": "Homework: AB 98",
-"mats": []
+"mats": [
+"PRI3_u4l6"
+]
 },
 {
 "date": "2027-01-03",
@@ -190,6 +196,7 @@ const DATA={
 "title": "How many spiders are there?",
 "words": "Look! There's a spider. How many spiders are there? There are nine. There's one.",
 "mats": [
+"KDG2_u5l2",
 "k2a-outside"
 ]
 },
@@ -201,7 +208,9 @@ const DATA={
 "lesson": "Unit 6 · Lesson 4 · Video & Grammar 2 · SB 104-106",
 "title": "Video and past simple",
 "words": "Past simple · Homework: WB 72-73",
-"mats": []
+"mats": [
+"SECF_u6l4"
+]
 },
 {
 "date": "2027-01-05",
@@ -212,6 +221,8 @@ const DATA={
 "title": "Review: let's go outside",
 "words": "Lesson 1 and 2 review",
 "mats": [
+"KDG2_u5l1",
+"KDG2_u5l2",
 "k2a-outside"
 ]
 },
@@ -224,6 +235,7 @@ const DATA={
 "title": "Grammar and review",
 "words": "Homework: AB 102",
 "mats": [
+"PRI6_u4l6",
 "PRI6-0037_u4l4"
 ]
 },
@@ -235,7 +247,9 @@ const DATA={
 "lesson": "Unit 4 · Lesson 5 · Skills Up! & Phonics · SB 43, PB 123-125",
 "title": "Phonics: ng, ck",
 "words": "Homework: AB 97, PG Step 5",
-"mats": []
+"mats": [
+"PRI2_u4l5"
+]
 },
 {
 "date": "2027-01-06",
@@ -245,7 +259,9 @@ const DATA={
 "lesson": "Unit 4 · Lesson 1 · SB 35-36, AB 91",
 "title": "Habits",
 "words": "wake up early, wake up late, speak quietly, speak loudly, walk slowly, walk quickly · Homework: AB 92, PG Step 1",
-"mats": []
+"mats": [
+"PRI5_u4l1"
+]
 },
 {
 "date": "2027-01-07",
@@ -254,8 +270,10 @@ const DATA={
 "cls": "PRI6-0037",
 "lesson": "Unit 4 · Lesson 7 · Project Gallery (Unit Test) & Video",
 "title": "Unit 4 test day",
-"words": "",
-"mats": []
+"words": "rock climbing, mountain biking, surfing, paragliding, water skiing, rafting, advertisement, information, thrilling",
+"mats": [
+"PRI6_u4l7"
+]
 },
 {
 "date": "2027-01-08",
@@ -265,7 +283,9 @@ const DATA={
 "lesson": "Unit 2 · Lesson 1 · SB 13-14, AB 65",
 "title": "School items",
 "words": "pencil, crayon, rubber, ruler, pencil case, notebook · What's this? It's a pencil. · Homework: AB 66, PG Step 1",
-"mats": []
+"mats": [
+"PRI1_u2l1"
+]
 },
 {
 "date": "2027-01-08",
@@ -274,11 +294,788 @@ const DATA={
 "cls": "PRI5-0034",
 "lesson": "Cambridge Test Preparation",
 "title": "Listening and speaking",
+"words": "listen, spell, picture, different, answer, story, number, clock",
+"mats": [
+"PRI5_prep"
+]
+},
+{
+"date": "2027-01-09",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 4 · Lesson 4 · Let's Read · SB 3, AB 53",
+"title": "Letters m, n, o, p",
+"words": "monkey, moon, nose, nut, octopus, orange, pig, pen",
+"mats": [
+"KDG1_u4l4"
+]
+},
+{
+"date": "2027-01-09",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 7 · Lesson 3 · Story · SB 27-28, AB 81",
+"title": "Story and tongue twister: e",
+"words": "swim, drive, cook, read, wink, ride a bike, egg, elephant",
+"mats": [
+"PRI1_u7l3"
+]
+},
+{
+"date": "2027-01-09",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 6 · Lesson 5 · Writing & Mission · SB 107-108, WB 74-75",
+"title": "Writing about places in your city",
+"words": "city, park, museum, busy, quiet, famous, recycle, clean up",
+"mats": [
+"SECF_u6l5"
+]
+},
+{
+"date": "2027-01-10",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 5 · Lesson 9 · Review & Test · SB 8",
+"title": "Unit 5 review",
+"words": "rabbit, mouse, spider, bee, ant, flower, tree, butterfly, caterpillar",
+"mats": [
+"KDG2_u5l9"
+]
+},
+{
+"date": "2027-01-10",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Review 2 · SB 45-46, AB 99",
+"title": "Review of Units 3 and 4",
+"words": "grapes, watermelon, mushroom, cucumber, cheese, butter, pilot, dentist, postal worker, mechanic",
+"mats": [
+"PRI3_r2"
+]
+},
+{
+"date": "2027-01-10",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 5 · Lesson 4 · Let's Read · SB 3, AB 53",
+"title": "Letters f, u, j, b · my, your",
+"words": "fox, fish, umbrella, up, jam, juice, bee, ball",
+"mats": [
+"KDG2_u5l4"
+]
+},
+{
+"date": "2027-01-10",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 6 · Lesson 6 · Literacy Builder · SB 110-111",
+"title": "A tour of a town",
+"words": "tour, tour guide, visitor, castle, view, dessert, start, ticket",
+"mats": [
+"SECF_u6l6"
+]
+},
+{
+"date": "2027-01-12",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 5 · Lesson 5 · Project · SB 4, AB 54",
+"title": "Butterfly life cycle",
+"words": "egg, caterpillar, pupa, butterfly",
+"mats": [
+"KDG2A-0059_u5l5"
+]
+},
+{
+"date": "2027-01-12",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Review 2 · SB 45-46, AB 103",
+"title": "Review of Units 3 and 4",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-13",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Unit 4 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Unit 4 test day",
+"words": "doctor, chef, teacher, nurse, bus driver, student, farmer, firefighter, police officer, vet",
+"mats": [
+"PRI2_u4l7"
+]
+},
+{
+"date": "2027-01-13",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 4 · Lesson 3 · Reading · SB 39-40, AB 95",
+"title": "Reading: a school story",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-14",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 5 · Lesson 6 · Story Time 1 · SB 5, NB 89-90",
+"title": "Story: We can share",
+"words": "spider, flower, butterfly, bee, tree, caterpillar, ant",
+"mats": [
+"KDG2A-0059_u5l7"
+]
+},
+{
+"date": "2027-01-14",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Cambridge Test Preparation",
+"title": "Listening and speaking",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-15",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 2 · Lesson 3 · Story · SB 17-18, AB 69",
+"title": "Story: a strange classroom · m, n",
+"words": "monkey, mouse, milk, map, nose, nut, notebook, net",
+"mats": [
+"PRI1_u2l3"
+]
+},
+{
+"date": "2027-01-15",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "P5A Listening, Reading & Writing Test",
+"title": "Test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-16",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 4 · Lesson 6 · Story Time · SB 5-6, AB 55",
+"title": "Story: my family",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-16",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 7 · Lesson 5 · Phonics · SB 31, PB 113-115",
+"title": "Phonics: b, f, y, z",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-16",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 6 · Lesson 7 · Reflection & Unit Test · WB 76",
+"title": "Unit 6 review and test",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-17",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 6 · Lesson 2 · Let's Learn · SB 10, AB 58",
+"title": "Where's Coco? She's in the bedroom.",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-17",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "P3AB Speaking Test",
+"title": "Speaking test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-17",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 5 · Lesson 6 · Story Time 1 · SB 5",
+"title": "Story: We can share",
+"words": "spider, flower, butterfly, bee, tree, caterpillar, ant",
+"mats": [
+"KDG2A-0059_u5l7"
+]
+},
+{
+"date": "2027-01-17",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Project 3A",
+"title": "Eco Day sticker",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-19",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 5 · Lesson 7 · Story Time 2 · SB 6, AB 55",
+"title": "Story: We can share",
+"words": "spider, flower, butterfly, bee, tree, caterpillar, ant",
+"mats": [
+"KDG2A-0059_u5l7"
+]
+},
+{
+"date": "2027-01-19",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "P6A Speaking Test",
+"title": "Speaking test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-20",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "Cambridge Test Preparation",
+"title": "Listening and speaking",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-20",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 4 · Lesson 5 · Reading & Writing · SB 43",
+"title": "Free time survey",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-21",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 5 · Lesson 8 · Let's Count · SB 7, AB 56",
+"title": "Count from 1 to 15",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-21",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "P6A Listening, Reading & Writing Test",
+"title": "Test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-22",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 2 · Lesson 5 · Phonics · SB 21, PB 109-111",
+"title": "Phonics: i, n, s, h",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-22",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Reader 2",
+"title": "Echo and Narcissus",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-23",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Unit 4 · Lesson 8 · Review & Test · SB 8",
+"title": "Unit 4 review",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-23",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 7 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Unit 7 test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-23",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Project 3B",
+"title": "Eco Day sticker: present it",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-24",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 6 · Lesson 4 · Let's Read · SB 11, AB 59",
+"title": "Letters qu, v, w · yes, no",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-24",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Reader 1",
+"title": "Jack and the Beanstalk",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-24",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 5 · Lesson 8 · Let's Count · SB 7, AB 56",
+"title": "Count from 1 to 15",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-24",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 1 · Vocabulary · SB 112-116, WB 80-81",
+"title": "Health",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-26",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 5 · Lesson 9 · Review & Test · SB 8",
+"title": "Unit 5 review",
+"words": "rabbit, mouse, spider, bee, ant, flower, tree, butterfly, caterpillar",
+"mats": [
+"KDG2_u5l9"
+]
+},
+{
+"date": "2027-01-26",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Reader 1",
+"title": "Arachne and Athena",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-27",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI2-0022",
+"lesson": "P2A Listening, Reading & Writing Test",
+"title": "Test day",
+"words": "doctor, chef, teacher, nurse, bus driver, student, farmer, firefighter, police officer, vet",
+"mats": [
+"PRI2_u4l7"
+]
+},
+{
+"date": "2027-01-27",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0033",
+"lesson": "Unit 4 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Unit 4 test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-28",
+"start": "17:20",
+"end": "18:50",
+"cls": "KDG2-0044",
+"lesson": "Unit 6 · Lesson 1 · Vocabulary · SB 9, AB 57",
+"title": "My house: new words",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-28",
+"start": "19:10",
+"end": "21:10",
+"cls": "PRI6-0037",
+"lesson": "Reader 2",
+"title": "Arachne and Athena",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-29",
+"start": "17:15",
+"end": "19:15",
+"cls": "PRI1-0010",
+"lesson": "Unit 2 · Lesson 7 · Project Gallery (Unit Test) & Video",
+"title": "Unit 2 test day",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-29",
+"start": "19:20",
+"end": "21:20",
+"cls": "PRI5-0034",
+"lesson": "Unit 5 · Lesson 2 · SB 3-4, AB 61",
+"title": "International foods",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-30",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG1-0067",
+"lesson": "Real World 2 · SB 10, AB 58",
+"title": "Hello, this is my family",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-30",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI1-0014",
+"lesson": "Unit 8 · Lesson 2 · SB 35-36, AB 89",
+"title": "My face",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-30",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 2 · Speaking & Grammar 1 · SB 117-119, WB 82-83",
+"title": "should and shouldn't",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-31",
+"start": "08:15",
+"end": "09:45",
+"cls": "KDG2A-0059",
+"lesson": "Unit 6 · next lesson (check the school's schedule)",
+"title": "My house",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-31",
+"start": "10:00",
+"end": "12:00",
+"cls": "PRI3-0024",
+"lesson": "Unit 5 · Lesson 1 · SB 1-2, AB 55",
+"title": "Appearance",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-31",
+"start": "16:15",
+"end": "17:45",
+"cls": "KDG2-0006",
+"lesson": "Unit 6 · Lesson 1 · Vocabulary · SB 9, AB 57",
+"title": "My house: new words",
+"words": "",
+"mats": []
+},
+{
+"date": "2027-01-31",
+"start": "18:30",
+"end": "20:30",
+"cls": "SECF-0053",
+"lesson": "Unit 7 · Lesson 3 · Reading · SB 120-121, WB 84-85",
+"title": "Health reading",
 "words": "",
 "mats": []
 }
 ],
 "materials": [
+{
+"id": "PRI1_u2l3",
+"cls": "PRI1",
+"title": "Story Time: m and n 🐭",
+"date": "2027-01-15",
+"words": "monkey, mouse, milk, map, nose, nut, notebook, net",
+"f": {
+"game": "lessons/PRI1_u2l3/game.html",
+"slides": "lessons/PRI1_u2l3/slides.html",
+"answers": "lessons/PRI1_u2l3/answers.html",
+"ws": "lessons/PRI1_u2l3/worksheet.pdf",
+"docx": "lessons/PRI1_u2l3/worksheet.docx"
+},
+"th": "thumbs/PRI1_u2l3.jpg"
+},
+{
+"id": "PRI2_u4l7",
+"cls": "PRI2",
+"title": "Unit 4 Test Day: am, is, are 🏙️",
+"date": "2027-01-13",
+"words": "doctor, chef, teacher, nurse, bus driver, student, farmer, firefighter, police officer, vet",
+"f": {
+"game": "lessons/PRI2_u4l7/game.html",
+"slides": "lessons/PRI2_u4l7/slides.html",
+"answers": "lessons/PRI2_u4l7/answers.html",
+"ws": "lessons/PRI2_u4l7/worksheet.pdf",
+"docx": "lessons/PRI2_u4l7/worksheet.docx"
+},
+"th": "thumbs/PRI2_u4l7.jpg"
+},
+{
+"id": "KDG2_u5l4",
+"cls": "KDG2",
+"title": "Sounds f, u, j, b 🦊",
+"date": "2027-01-10",
+"words": "fox, fish, umbrella, up, jam, juice, bee, ball",
+"f": {
+"game": "lessons/KDG2_u5l4/game.html",
+"slides": "lessons/KDG2_u5l4/slides.html",
+"answers": "lessons/KDG2_u5l4/answers.html",
+"ws": "lessons/KDG2_u5l4/worksheet.pdf",
+"docx": "lessons/KDG2_u5l4/worksheet.docx"
+},
+"th": "thumbs/KDG2_u5l4.jpg"
+},
+{
+"id": "KDG2_u5l9",
+"cls": "KDG2",
+"title": "Unit 5 Party: Let's Go Outside 🎉",
+"date": "2027-01-10",
+"words": "rabbit, mouse, spider, bee, ant, flower, tree, butterfly, caterpillar",
+"f": {
+"game": "lessons/KDG2_u5l9/game.html",
+"slides": "lessons/KDG2_u5l9/slides.html",
+"answers": "lessons/KDG2_u5l9/answers.html",
+"ws": "lessons/KDG2_u5l9/worksheet.pdf",
+"docx": "lessons/KDG2_u5l9/worksheet.docx"
+},
+"th": "thumbs/KDG2_u5l9.jpg"
+},
+{
+"id": "PRI3_r2",
+"cls": "PRI3",
+"title": "Review 2: Market and Jobs 🛒",
+"date": "2027-01-10",
+"words": "grapes, watermelon, mushroom, cucumber, cheese, butter, pilot, dentist, postal worker, mechanic",
+"f": {
+"game": "lessons/PRI3_r2/game.html",
+"slides": "lessons/PRI3_r2/slides.html",
+"answers": "lessons/PRI3_r2/answers.html",
+"ws": "lessons/PRI3_r2/worksheet.pdf",
+"docx": "lessons/PRI3_r2/worksheet.docx"
+},
+"th": "thumbs/PRI3_r2.jpg"
+},
+{
+"id": "SECF_u6l6",
+"cls": "SECF",
+"title": "Be a Tour Guide! 🧭",
+"date": "2027-01-10",
+"words": "tour, tour guide, visitor, castle, view, dessert, start, ticket",
+"f": {
+"game": "lessons/SECF_u6l6/game.html",
+"slides": "lessons/SECF_u6l6/slides.html",
+"answers": "lessons/SECF_u6l6/answers.html",
+"ws": "lessons/SECF_u6l6/worksheet.pdf",
+"docx": "lessons/SECF_u6l6/worksheet.docx"
+},
+"th": "thumbs/SECF_u6l6.jpg"
+},
+{
+"id": "KDG1_u4l4",
+"cls": "KDG1",
+"title": "Sounds m, n, o, p 🐵",
+"date": "2027-01-09",
+"words": "monkey, moon, nose, nut, octopus, orange, pig, pen",
+"f": {
+"game": "lessons/KDG1_u4l4/game.html",
+"slides": "lessons/KDG1_u4l4/slides.html",
+"answers": "lessons/KDG1_u4l4/answers.html",
+"ws": "lessons/KDG1_u4l4/worksheet.pdf",
+"docx": "lessons/KDG1_u4l4/worksheet.docx"
+},
+"th": "thumbs/KDG1_u4l4.jpg"
+},
+{
+"id": "PRI1_u7l3",
+"cls": "PRI1",
+"title": "Story Time: Can You Swim? 🏊",
+"date": "2027-01-09",
+"words": "swim, drive, cook, read, wink, ride a bike, egg, elephant",
+"f": {
+"game": "lessons/PRI1_u7l3/game.html",
+"slides": "lessons/PRI1_u7l3/slides.html",
+"answers": "lessons/PRI1_u7l3/answers.html",
+"ws": "lessons/PRI1_u7l3/worksheet.pdf",
+"docx": "lessons/PRI1_u7l3/worksheet.docx"
+},
+"th": "thumbs/PRI1_u7l3.jpg"
+},
+{
+"id": "SECF_u6l5",
+"cls": "SECF",
+"title": "My City, My Mission 🏙️",
+"date": "2027-01-09",
+"words": "city, park, museum, busy, quiet, famous, recycle, clean up",
+"f": {
+"game": "lessons/SECF_u6l5/game.html",
+"slides": "lessons/SECF_u6l5/slides.html",
+"answers": "lessons/SECF_u6l5/answers.html",
+"ws": "lessons/SECF_u6l5/worksheet.pdf",
+"docx": "lessons/SECF_u6l5/worksheet.docx"
+},
+"th": "thumbs/SECF_u6l5.jpg"
+},
+{
+"id": "PRI1_u2l1",
+"cls": "PRI1",
+"title": "School Items ✏️",
+"date": "2027-01-08",
+"words": "pencil, crayon, rubber, ruler, pencil case, notebook",
+"f": {
+"game": "lessons/PRI1_u2l1/game.html",
+"slides": "lessons/PRI1_u2l1/slides.html",
+"answers": "lessons/PRI1_u2l1/answers.html",
+"ws": "lessons/PRI1_u2l1/worksheet.pdf",
+"docx": "lessons/PRI1_u2l1/worksheet.docx"
+},
+"th": "thumbs/PRI1_u2l1.jpg"
+},
+{
+"id": "PRI5_prep",
+"cls": "PRI5",
+"title": "Exam Heroes: Listening & Speaking 🎧",
+"date": "2027-01-08",
+"words": "listen, spell, picture, different, answer, story, number, clock",
+"f": {
+"game": "lessons/PRI5_prep/game.html",
+"slides": "lessons/PRI5_prep/slides.html",
+"answers": "lessons/PRI5_prep/answers.html",
+"ws": "lessons/PRI5_prep/worksheet.pdf",
+"docx": "lessons/PRI5_prep/worksheet.docx"
+},
+"th": "thumbs/PRI5_prep.jpg"
+},
+{
+"id": "PRI6_u4l7",
+"cls": "PRI6",
+"title": "Unit 4 Adventure Challenge 🧗",
+"date": "2027-01-07",
+"words": "rock climbing, mountain biking, surfing, paragliding, water skiing, rafting, advertisement, information, thrilling",
+"f": {
+"game": "lessons/PRI6_u4l7/game.html",
+"slides": "lessons/PRI6_u4l7/slides.html",
+"answers": "lessons/PRI6_u4l7/answers.html",
+"ws": "lessons/PRI6_u4l7/worksheet.pdf",
+"docx": "lessons/PRI6_u4l7/worksheet.docx"
+},
+"th": "thumbs/PRI6_u4l7.jpg"
+},
+{
+"id": "PRI2_u4l5",
+"cls": "PRI2",
+"title": "Sounds ng and ck 🦆",
+"date": "2027-01-06",
+"words": "king, ring, sing, wing, duck, sock, rock, truck, sick",
+"f": {
+"game": "lessons/PRI2_u4l5/game.html",
+"slides": "lessons/PRI2_u4l5/slides.html",
+"answers": "lessons/PRI2_u4l5/answers.html",
+"ws": "lessons/PRI2_u4l5/worksheet.pdf",
+"docx": "lessons/PRI2_u4l5/worksheet.docx"
+},
+"th": "thumbs/PRI2_u4l5.jpg"
+},
+{
+"id": "PRI5_u4l1",
+"cls": "PRI5",
+"title": "Habits: How Do You Do It? ⏰",
+"date": "2027-01-06",
+"words": "wake up early, wake up late, speak quietly, speak loudly, walk slowly, walk quickly",
+"f": {
+"game": "lessons/PRI5_u4l1/game.html",
+"slides": "lessons/PRI5_u4l1/slides.html",
+"answers": "lessons/PRI5_u4l1/answers.html",
+"ws": "lessons/PRI5_u4l1/worksheet.pdf",
+"docx": "lessons/PRI5_u4l1/worksheet.docx"
+},
+"th": "thumbs/PRI5_u4l1.jpg"
+},
+{
+"id": "PRI6_u4l6",
+"cls": "PRI6",
+"title": "Have You Ever …? Present Perfect 🏔️",
+"date": "2027-01-05",
+"words": "watch fireworks, climb a mountain, explore a cave, swim in the ocean, ride a horse, go sledging, rafting, skydiving",
+"f": {
+"game": "lessons/PRI6_u4l6/game.html",
+"slides": "lessons/PRI6_u4l6/slides.html",
+"answers": "lessons/PRI6_u4l6/answers.html",
+"ws": "lessons/PRI6_u4l6/worksheet.pdf",
+"docx": "lessons/PRI6_u4l6/worksheet.docx"
+},
+"th": "thumbs/PRI6_u4l6.jpg"
+},
 {
 "id": "KDG2A-0059_u5l7",
 "cls": "KDG2A-0059",
@@ -293,6 +1090,36 @@ const DATA={
 "docx": "lessons/KDG2A-0059_u5l7/worksheet.docx"
 },
 "th": "thumbs/KDG2A-0059_u5l7.jpg"
+},
+{
+"id": "PRI3_u4l6",
+"cls": "PRI3",
+"title": "At the Fair: ear and air 🎡",
+"date": "2027-01-03",
+"words": "air, hair, chair, fair, stairs, ear, year, hear, near, tear",
+"f": {
+"game": "lessons/PRI3_u4l6/game.html",
+"slides": "lessons/PRI3_u4l6/slides.html",
+"answers": "lessons/PRI3_u4l6/answers.html",
+"ws": "lessons/PRI3_u4l6/worksheet.pdf",
+"docx": "lessons/PRI3_u4l6/worksheet.docx"
+},
+"th": "thumbs/PRI3_u4l6.jpg"
+},
+{
+"id": "SECF_u6l4",
+"cls": "SECF",
+"title": "EcoARK: A Recycled Building ♻️",
+"date": "2027-01-03",
+"words": "rubbish, recycled, material, bottle, earthquake, rainwater, community, strong",
+"f": {
+"game": "lessons/SECF_u6l4/game.html",
+"slides": "lessons/SECF_u6l4/slides.html",
+"answers": "lessons/SECF_u6l4/answers.html",
+"ws": "lessons/SECF_u6l4/worksheet.pdf",
+"docx": "lessons/SECF_u6l4/worksheet.docx"
+},
+"th": "thumbs/SECF_u6l4.jpg"
 },
 {
 "id": "KDG1-0067_u4l2",
@@ -340,6 +1167,21 @@ const DATA={
 "th": "thumbs/SECF-0053_u6l3.jpg"
 },
 {
+"id": "KDG2_u5l2",
+"cls": "KDG2",
+"title": "How Many Spiders? 🕷️",
+"date": "2026-12-31",
+"words": "rabbit, mouse, spider, bee, ant, flower, tree",
+"f": {
+"game": "lessons/KDG2_u5l2/game.html",
+"slides": "lessons/KDG2_u5l2/slides.html",
+"answers": "lessons/KDG2_u5l2/answers.html",
+"ws": "lessons/KDG2_u5l2/worksheet.pdf",
+"docx": "lessons/KDG2_u5l2/worksheet.docx"
+},
+"th": "thumbs/KDG2_u5l2.jpg"
+},
+{
 "id": "PRI6-0037_u4l5",
 "cls": "PRI6-0037",
 "title": "Curling: A Sport on Ice 🥌",
@@ -353,6 +1195,51 @@ const DATA={
 "docx": "lessons/PRI6-0037_u4l5/worksheet.docx"
 },
 "th": "thumbs/PRI6-0037_u4l5.jpg"
+},
+{
+"id": "PRI2_u4l4",
+"cls": "PRI2",
+"title": "Around Town: Jobs 👩‍🚒",
+"date": "2026-12-30",
+"words": "doctor, chef, teacher, nurse, bus driver, student, singer, dancer, farmer, vet, firefighter, police officer",
+"f": {
+"game": "lessons/PRI2_u4l4/game.html",
+"slides": "lessons/PRI2_u4l4/slides.html",
+"answers": "lessons/PRI2_u4l4/answers.html",
+"ws": "lessons/PRI2_u4l4/worksheet.pdf",
+"docx": "lessons/PRI2_u4l4/worksheet.docx"
+},
+"th": "thumbs/PRI2_u4l4.jpg"
+},
+{
+"id": "PRI5_u3l7",
+"cls": "PRI5",
+"title": "Unit 3 Test Day: Food and Taste 🌶️",
+"date": "2026-12-30",
+"words": "sweet, spicy, bitter, sour, salty, greasy, fruit salad, chicken wings, scrambled eggs",
+"f": {
+"game": "lessons/PRI5_u3l7/game.html",
+"slides": "lessons/PRI5_u3l7/slides.html",
+"answers": "lessons/PRI5_u3l7/answers.html",
+"ws": "lessons/PRI5_u3l7/worksheet.pdf",
+"docx": "lessons/PRI5_u3l7/worksheet.docx"
+},
+"th": "thumbs/PRI5_u3l7.jpg"
+},
+{
+"id": "KDG2_u5l1",
+"cls": "KDG2",
+"title": "Let's Go Outside! 🌳",
+"date": "2026-12-29",
+"words": "rabbit, mouse, spider, bee, ant, flower, tree, sky",
+"f": {
+"game": "lessons/KDG2_u5l1/game.html",
+"slides": "lessons/KDG2_u5l1/slides.html",
+"answers": "lessons/KDG2_u5l1/answers.html",
+"ws": "lessons/KDG2_u5l1/worksheet.pdf",
+"docx": "lessons/KDG2_u5l1/worksheet.docx"
+},
+"th": "thumbs/KDG2_u5l1.jpg"
 },
 {
 "id": "PRI6-0037_u4l4",
